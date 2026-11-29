@@ -1,0 +1,16 @@
+{
+  "dataset": "dataset_c_heteroscedastic",
+  "seed": 2031,
+  "device_used": "cuda:0",
+  "best_epoch": 39,
+  "best_val_es": 4.970099449157715,
+  "lambda_t": 0.4049667418003082,
+  "lambda_f": 0.5950332880020142,
+  "selected_taus": {
+    "euclidean": 1.0,
+    "stft": 1.0,
+    "concat_euclidean": 1.0,
+    "future_score_learned": 1.0
+  },
+  "elapsed_seconds": 11.9
+}

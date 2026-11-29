@@ -1,0 +1,62 @@
+2026-11-29 15:50:32 | INFO | Starting DCLF-MVP1 run | datasets=['dataset_a_trend', 'dataset_b_frequency', 'dataset_c_heteroscedastic'] | seeds=[2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035] | device=cuda:0
+2026-11-29 15:50:32 | INFO | [START] dataset_a_trend | seed=2026
+2026-11-29 15:50:43 | INFO | [DONE]  dataset_a_trend | seed=2026 | 11.08s | best_ep=3 | lam_t=0.596 lam_f=0.404 | SW2(E=0.2191, F=0.6112, C=0.2375, L=0.2021)
+2026-11-29 15:50:43 | INFO | [START] dataset_a_trend | seed=2027
+2026-11-29 15:50:54 | INFO | [DONE]  dataset_a_trend | seed=2027 | 10.54s | best_ep=12 | lam_t=0.500 lam_f=0.500 | SW2(E=0.2029, F=0.5391, C=0.2253, L=0.1926)
+2026-11-29 15:50:54 | INFO | [START] dataset_a_trend | seed=2028
+2026-11-29 15:51:03 | INFO | [DONE]  dataset_a_trend | seed=2028 | 9.74s | best_ep=3 | lam_t=0.575 lam_f=0.425 | SW2(E=0.1940, F=0.5460, C=0.2089, L=0.1797)
+2026-11-29 15:51:03 | INFO | [START] dataset_a_trend | seed=2029
+2026-11-29 15:51:15 | INFO | [DONE]  dataset_a_trend | seed=2029 | 11.52s | best_ep=31 | lam_t=0.600 lam_f=0.400 | SW2(E=0.1977, F=0.5422, C=0.2124, L=0.1821)
+2026-11-29 15:51:15 | INFO | [START] dataset_a_trend | seed=2030
+2026-11-29 15:51:25 | INFO | [DONE]  dataset_a_trend | seed=2030 | 9.84s | best_ep=3 | lam_t=0.616 lam_f=0.384 | SW2(E=0.2127, F=0.6130, C=0.2292, L=0.1939)
+2026-11-29 15:51:25 | INFO | [START] dataset_a_trend | seed=2031
+2026-11-29 15:51:35 | INFO | [DONE]  dataset_a_trend | seed=2031 | 9.97s | best_ep=3 | lam_t=0.641 lam_f=0.359 | SW2(E=0.1943, F=0.5366, C=0.2104, L=0.1789)
+2026-11-29 15:51:35 | INFO | [START] dataset_a_trend | seed=2032
+2026-11-29 15:51:44 | INFO | [DONE]  dataset_a_trend | seed=2032 | 9.64s | best_ep=3 | lam_t=0.625 lam_f=0.375 | SW2(E=0.2107, F=0.5780, C=0.2265, L=0.1910)
+2026-11-29 15:51:44 | INFO | [START] dataset_a_trend | seed=2033
+2026-11-29 15:51:54 | INFO | [DONE]  dataset_a_trend | seed=2033 | 10.02s | best_ep=3 | lam_t=0.663 lam_f=0.337 | SW2(E=0.2045, F=0.5694, C=0.2216, L=0.1865)
+2026-11-29 15:51:54 | INFO | [START] dataset_a_trend | seed=2034
+2026-11-29 15:52:06 | INFO | [DONE]  dataset_a_trend | seed=2034 | 11.15s | best_ep=26 | lam_t=0.525 lam_f=0.475 | SW2(E=0.1973, F=0.5832, C=0.2123, L=0.1801)
+2026-11-29 15:52:06 | INFO | [START] dataset_a_trend | seed=2035
+2026-11-29 15:52:16 | INFO | [DONE]  dataset_a_trend | seed=2035 | 10.14s | best_ep=5 | lam_t=0.559 lam_f=0.441 | SW2(E=0.1988, F=0.6113, C=0.2106, L=0.1791)
+2026-11-29 15:52:16 | INFO | [START] dataset_b_frequency | seed=2026
+2026-11-29 15:52:27 | INFO | [DONE]  dataset_b_frequency | seed=2026 | 11.41s | best_ep=27 | lam_t=0.466 lam_f=0.534 | SW2(E=1.6711, F=1.8560, C=1.6496, L=1.0529)
+2026-11-29 15:52:27 | INFO | [START] dataset_b_frequency | seed=2027
+2026-11-29 15:52:40 | INFO | [DONE]  dataset_b_frequency | seed=2027 | 13.08s | best_ep=64 | lam_t=0.449 lam_f=0.551 | SW2(E=1.6340, F=1.7749, C=1.6074, L=1.0156)
+2026-11-29 15:52:40 | INFO | [START] dataset_b_frequency | seed=2028
+2026-11-29 15:52:52 | INFO | [DONE]  dataset_b_frequency | seed=2028 | 11.47s | best_ep=31 | lam_t=0.455 lam_f=0.545 | SW2(E=1.5480, F=1.7519, C=1.5815, L=1.0527)
+2026-11-29 15:52:52 | INFO | [START] dataset_b_frequency | seed=2029
+2026-11-29 15:53:03 | INFO | [DONE]  dataset_b_frequency | seed=2029 | 11.60s | best_ep=33 | lam_t=0.477 lam_f=0.523 | SW2(E=1.6355, F=1.8256, C=1.6289, L=1.0510)
+2026-11-29 15:53:03 | INFO | [START] dataset_b_frequency | seed=2030
+2026-11-29 15:53:14 | INFO | [DONE]  dataset_b_frequency | seed=2030 | 11.23s | best_ep=27 | lam_t=0.433 lam_f=0.567 | SW2(E=1.5618, F=1.7338, C=1.5501, L=1.0334)
+2026-11-29 15:53:14 | INFO | [START] dataset_b_frequency | seed=2031
+2026-11-29 15:53:28 | INFO | [DONE]  dataset_b_frequency | seed=2031 | 13.65s | best_ep=74 | lam_t=0.433 lam_f=0.567 | SW2(E=1.6848, F=1.8785, C=1.6761, L=1.0694)
+2026-11-29 15:53:28 | INFO | [START] dataset_b_frequency | seed=2032
+2026-11-29 15:53:41 | INFO | [DONE]  dataset_b_frequency | seed=2032 | 13.07s | best_ep=63 | lam_t=0.416 lam_f=0.584 | SW2(E=1.6564, F=1.8638, C=1.6482, L=1.0818)
+2026-11-29 15:53:41 | INFO | [START] dataset_b_frequency | seed=2033
+2026-11-29 15:53:53 | INFO | [DONE]  dataset_b_frequency | seed=2033 | 12.30s | best_ep=46 | lam_t=0.480 lam_f=0.520 | SW2(E=1.5775, F=1.7461, C=1.5674, L=1.0504)
+2026-11-29 15:53:53 | INFO | [START] dataset_b_frequency | seed=2034
+2026-11-29 15:54:06 | INFO | [DONE]  dataset_b_frequency | seed=2034 | 12.32s | best_ep=46 | lam_t=0.451 lam_f=0.549 | SW2(E=1.5467, F=1.7703, C=1.5934, L=1.0601)
+2026-11-29 15:54:06 | INFO | [START] dataset_b_frequency | seed=2035
+2026-11-29 15:54:19 | INFO | [DONE]  dataset_b_frequency | seed=2035 | 13.62s | best_ep=73 | lam_t=0.430 lam_f=0.570 | SW2(E=1.5293, F=1.6832, C=1.5030, L=0.9939)
+2026-11-29 15:54:19 | INFO | [START] dataset_c_heteroscedastic | seed=2026
+2026-11-29 15:54:30 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2026 | 10.24s | best_ep=6 | lam_t=0.497 lam_f=0.503 | SW2(E=1.0347, F=1.0193, C=1.0186, L=1.0067)
+2026-11-29 15:54:30 | INFO | [START] dataset_c_heteroscedastic | seed=2027
+2026-11-29 15:54:42 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2027 | 12.77s | best_ep=68 | lam_t=0.252 lam_f=0.748 | SW2(E=1.0178, F=0.9816, C=0.9755, L=0.9841)
+2026-11-29 15:54:42 | INFO | [START] dataset_c_heteroscedastic | seed=2028
+2026-11-29 15:54:52 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2028 | 9.91s | best_ep=0 | lam_t=0.500 lam_f=0.500 | SW2(E=1.0132, F=1.0023, C=1.0090, L=1.0090)
+2026-11-29 15:54:52 | INFO | [START] dataset_c_heteroscedastic | seed=2029
+2026-11-29 15:55:02 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2029 | 10.10s | best_ep=5 | lam_t=0.377 lam_f=0.623 | SW2(E=1.0579, F=0.9673, C=1.0179, L=1.0007)
+2026-11-29 15:55:02 | INFO | [START] dataset_c_heteroscedastic | seed=2030
+2026-11-29 15:55:12 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2030 | 9.90s | best_ep=1 | lam_t=0.524 lam_f=0.476 | SW2(E=1.0775, F=1.0629, C=1.0408, L=1.0454)
+2026-11-29 15:55:12 | INFO | [START] dataset_c_heteroscedastic | seed=2031
+2026-11-29 15:55:24 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2031 | 11.90s | best_ep=39 | lam_t=0.405 lam_f=0.595 | SW2(E=1.1547, F=1.1476, C=1.1627, L=1.1366)
+2026-11-29 15:55:24 | INFO | [START] dataset_c_heteroscedastic | seed=2032
+2026-11-29 15:55:34 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2032 | 9.87s | best_ep=0 | lam_t=0.500 lam_f=0.500 | SW2(E=1.0413, F=0.9503, C=0.9943, L=0.9943)
+2026-11-29 15:55:34 | INFO | [START] dataset_c_heteroscedastic | seed=2033
+2026-11-29 15:55:45 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2033 | 11.29s | best_ep=28 | lam_t=0.511 lam_f=0.489 | SW2(E=1.0475, F=1.0157, C=1.0119, L=1.0080)
+2026-11-29 15:55:45 | INFO | [START] dataset_c_heteroscedastic | seed=2034
+2026-11-29 15:55:57 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2034 | 11.40s | best_ep=30 | lam_t=0.501 lam_f=0.499 | SW2(E=1.1731, F=1.2267, C=1.1881, L=1.1607)
+2026-11-29 15:55:57 | INFO | [START] dataset_c_heteroscedastic | seed=2035
+2026-11-29 15:56:07 | INFO | [DONE]  dataset_c_heteroscedastic | seed=2035 | 10.05s | best_ep=1 | lam_t=0.474 lam_f=0.526 | SW2(E=1.0357, F=0.9612, C=0.9930, L=0.9911)
+2026-11-29 15:56:07 | INFO | Aggregated raw CSV tables successfully.

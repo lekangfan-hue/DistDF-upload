@@ -1,0 +1,16 @@
+{
+  "dataset": "dataset_a_trend",
+  "seed": 2030,
+  "device_used": "cuda:0",
+  "best_epoch": 3,
+  "best_val_es": 1.2974618673324585,
+  "lambda_t": 0.6161444783210754,
+  "lambda_f": 0.38385552167892456,
+  "selected_taus": {
+    "euclidean": 0.1,
+    "stft": 1.0,
+    "concat_euclidean": 0.3,
+    "future_score_learned": 0.3
+  },
+  "elapsed_seconds": 9.84
+}

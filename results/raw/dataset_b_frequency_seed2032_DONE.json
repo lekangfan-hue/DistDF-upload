@@ -1,0 +1,16 @@
+{
+  "dataset": "dataset_b_frequency",
+  "seed": 2032,
+  "device_used": "cuda:0",
+  "best_epoch": 63,
+  "best_val_es": 3.0773000717163086,
+  "lambda_t": 0.4164779782295227,
+  "lambda_f": 0.5835220217704773,
+  "selected_taus": {
+    "euclidean": 0.3,
+    "stft": 0.3,
+    "concat_euclidean": 0.3,
+    "future_score_learned": 0.1
+  },
+  "elapsed_seconds": 13.07
+}
