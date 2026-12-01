@@ -1,0 +1,13 @@
+scenario,seed,method,control_type,control_value,actual_neff_mean,local_sw2
+scenario_b_variance,2044,euclidean,matched_neff,100.0,100.00000000389292,0.4077918535766982
+scenario_b_variance,2044,euclidean,matched_neff,300.0,300.0000001063084,0.36858941331836437
+scenario_b_variance,2044,stft,matched_neff,100.0,99.99999996154932,0.43737464467717113
+scenario_b_variance,2044,stft,matched_neff,300.0,299.9999999315278,0.38516625566288737
+scenario_b_variance,2044,concat_euclidean,matched_neff,100.0,99.99999997729792,0.4177651069428153
+scenario_b_variance,2044,concat_euclidean,matched_neff,300.0,300.00000009017333,0.3748155363576082
+scenario_b_variance,2044,mse_metric,matched_neff,100.0,99.99999999739649,0.4219397653277373
+scenario_b_variance,2044,mse_metric,matched_neff,300.0,300.00000000473585,0.37560327358523493
+scenario_b_variance,2044,es_metric,matched_neff,100.0,100.00000002854615,0.3869077715373471
+scenario_b_variance,2044,es_metric,matched_neff,300.0,300.00000002831126,0.3547176223058727
+scenario_b_variance,2044,posterior_oracle,matched_neff,100.0,100.00000001300744,0.2479304037344949
+scenario_b_variance,2044,posterior_oracle,matched_neff,300.0,299.999999978881,0.21223483340288893

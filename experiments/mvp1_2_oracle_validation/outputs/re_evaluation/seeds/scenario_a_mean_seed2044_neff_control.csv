@@ -1,0 +1,13 @@
+scenario,seed,method,control_type,control_value,actual_neff_mean,local_sw2
+scenario_a_mean,2044,euclidean,matched_neff,100.0,100.00000000389292,0.868555166276709
+scenario_a_mean,2044,euclidean,matched_neff,300.0,300.0000001063084,0.8685376584062321
+scenario_a_mean,2044,stft,matched_neff,100.0,99.99999996154932,0.9173128197366925
+scenario_a_mean,2044,stft,matched_neff,300.0,299.9999999315278,0.8994752583533803
+scenario_a_mean,2044,concat_euclidean,matched_neff,100.0,99.99999997729792,0.8859111891204028
+scenario_a_mean,2044,concat_euclidean,matched_neff,300.0,300.00000009017333,0.8797066266155904
+scenario_a_mean,2044,mse_metric,matched_neff,100.0,100.00000001345344,0.8182801068000096
+scenario_a_mean,2044,mse_metric,matched_neff,300.0,300.00000004675377,0.8410527672624348
+scenario_a_mean,2044,es_metric,matched_neff,100.0,100.00000006632128,0.8171452145580457
+scenario_a_mean,2044,es_metric,matched_neff,300.0,300.00000001228705,0.8398476223799465
+scenario_a_mean,2044,posterior_oracle,matched_neff,100.0,99.99999998174182,0.3382887922719967
+scenario_a_mean,2044,posterior_oracle,matched_neff,300.0,300.0000000052059,0.5194331948212016

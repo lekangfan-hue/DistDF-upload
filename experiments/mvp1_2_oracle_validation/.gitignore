@@ -1,0 +1,5 @@
+# Exclude large (>100MB GitHub limit) reproducible binary quantile embedding caches (~301MB each)
+# All distance matrices, convergence references, per-seed/per-query CSVs, plots, logs, and reports remain tracked.
+outputs/oracle/*_quantile_embeddings_*.npz
+__pycache__/
+*.pyc
