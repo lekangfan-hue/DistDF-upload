@@ -1,0 +1,84 @@
+2026-12-01 11:13:45 | INFO | Calibrated SharedHistoryModel | alpha=1.6598 | pilot_norm_entropy=0.5000 (target=0.50) | device=cuda:0 (NVIDIA GeForce RTX 4090)
+2026-12-01 11:13:45 | INFO | [START] scenario_a_mean | seed=2036
+2026-12-01 11:14:05 | INFO | [DONE]  scenario_a_mean | seed=2036 | 19.4s | ep(MSE=114,ES=102) | SW2(E=0.846, F=0.883, C=0.862, MSE=0.816, ES=0.812, O=0.329)
+2026-12-01 11:14:05 | INFO | [START] scenario_a_mean | seed=2037
+2026-12-01 11:14:24 | INFO | [DONE]  scenario_a_mean | seed=2037 | 19.3s | ep(MSE=126,ES=113) | SW2(E=0.803, F=0.840, C=0.822, MSE=0.777, ES=0.771, O=0.338)
+2026-12-01 11:14:24 | INFO | [START] scenario_a_mean | seed=2038
+2026-12-01 11:14:42 | INFO | [DONE]  scenario_a_mean | seed=2038 | 18.4s | ep(MSE=122,ES=107) | SW2(E=0.951, F=0.995, C=0.967, MSE=0.902, ES=0.898, O=0.371)
+2026-12-01 11:14:42 | INFO | [START] scenario_a_mean | seed=2039
+2026-12-01 11:15:01 | INFO | [DONE]  scenario_a_mean | seed=2039 | 18.9s | ep(MSE=116,ES=105) | SW2(E=0.967, F=1.011, C=0.989, MSE=0.902, ES=0.906, O=0.324)
+2026-12-01 11:15:01 | INFO | [START] scenario_a_mean | seed=2040
+2026-12-01 11:15:20 | INFO | [DONE]  scenario_a_mean | seed=2040 | 19.1s | ep(MSE=129,ES=110) | SW2(E=0.967, F=1.015, C=0.989, MSE=0.921, ES=0.914, O=0.376)
+2026-12-01 11:15:20 | INFO | [START] scenario_a_mean | seed=2041
+2026-12-01 11:15:40 | INFO | [DONE]  scenario_a_mean | seed=2041 | 19.9s | ep(MSE=133,ES=118) | SW2(E=0.776, F=0.816, C=0.794, MSE=0.764, ES=0.753, O=0.315)
+2026-12-01 11:15:40 | INFO | [START] scenario_a_mean | seed=2042
+2026-12-01 11:15:59 | INFO | [DONE]  scenario_a_mean | seed=2042 | 18.3s | ep(MSE=121,ES=107) | SW2(E=0.968, F=1.013, C=0.986, MSE=0.907, ES=0.903, O=0.383)
+2026-12-01 11:15:59 | INFO | [START] scenario_a_mean | seed=2043
+2026-12-01 11:16:17 | INFO | [DONE]  scenario_a_mean | seed=2043 | 18.2s | ep(MSE=118,ES=107) | SW2(E=0.887, F=0.920, C=0.900, MSE=0.830, ES=0.829, O=0.323)
+2026-12-01 11:16:17 | INFO | [START] scenario_a_mean | seed=2044
+2026-12-01 11:16:36 | INFO | [DONE]  scenario_a_mean | seed=2044 | 18.8s | ep(MSE=126,ES=108) | SW2(E=0.942, F=0.978, C=0.958, MSE=0.888, ES=0.887, O=0.347)
+2026-12-01 11:16:36 | INFO | [START] scenario_a_mean | seed=2045
+2026-12-01 11:16:54 | INFO | [DONE]  scenario_a_mean | seed=2045 | 18.6s | ep(MSE=117,ES=104) | SW2(E=0.827, F=0.861, C=0.845, MSE=0.804, ES=0.793, O=0.324)
+2026-12-01 11:16:54 | INFO | [START] scenario_b_variance | seed=2036
+2026-12-01 11:17:17 | INFO | [DONE]  scenario_b_variance | seed=2036 | 22.4s | ep(MSE=276,ES=129) | SW2(E=0.381, F=0.383, C=0.384, MSE=0.383, ES=0.371, O=0.221)
+2026-12-01 11:17:17 | INFO | [START] scenario_b_variance | seed=2037
+2026-12-01 11:17:41 | INFO | [DONE]  scenario_b_variance | seed=2037 | 24.0s | ep(MSE=300,ES=205) | SW2(E=0.382, F=0.380, C=0.382, MSE=0.379, ES=0.372, O=0.235)
+2026-12-01 11:17:41 | INFO | [START] scenario_b_variance | seed=2038
+2026-12-01 11:18:04 | INFO | [DONE]  scenario_b_variance | seed=2038 | 22.8s | ep(MSE=202,ES=203) | SW2(E=0.403, F=0.404, C=0.404, MSE=0.404, ES=0.390, O=0.236)
+2026-12-01 11:18:04 | INFO | [START] scenario_b_variance | seed=2039
+2026-12-01 11:18:28 | INFO | [DONE]  scenario_b_variance | seed=2039 | 24.1s | ep(MSE=299,ES=202) | SW2(E=0.405, F=0.408, C=0.408, MSE=0.408, ES=0.392, O=0.226)
+2026-12-01 11:18:28 | INFO | [START] scenario_b_variance | seed=2040
+2026-12-01 11:18:43 | INFO | [DONE]  scenario_b_variance | seed=2040 | 15.8s | ep(MSE=0,ES=147) | SW2(E=0.393, F=0.397, C=0.395, MSE=0.395, ES=0.385, O=0.224)
+2026-12-01 11:18:43 | INFO | [START] scenario_b_variance | seed=2041
+2026-12-01 11:19:08 | INFO | [DONE]  scenario_b_variance | seed=2041 | 25.0s | ep(MSE=300,ES=215) | SW2(E=0.381, F=0.385, C=0.383, MSE=0.382, ES=0.375, O=0.218)
+2026-12-01 11:19:08 | INFO | [START] scenario_b_variance | seed=2042
+2026-12-01 11:19:32 | INFO | [DONE]  scenario_b_variance | seed=2042 | 23.3s | ep(MSE=271,ES=145) | SW2(E=0.390, F=0.392, C=0.391, MSE=0.392, ES=0.378, O=0.234)
+2026-12-01 11:19:32 | INFO | [START] scenario_b_variance | seed=2043
+2026-12-01 11:19:51 | INFO | [DONE]  scenario_b_variance | seed=2043 | 19.8s | ep(MSE=141,ES=152) | SW2(E=0.388, F=0.387, C=0.390, MSE=0.388, ES=0.373, O=0.220)
+2026-12-01 11:19:51 | INFO | [START] scenario_b_variance | seed=2044
+2026-12-01 11:20:16 | INFO | [DONE]  scenario_b_variance | seed=2044 | 24.1s | ep(MSE=182,ES=300) | SW2(E=0.388, F=0.389, C=0.391, MSE=0.390, ES=0.379, O=0.224)
+2026-12-01 11:20:16 | INFO | [START] scenario_b_variance | seed=2045
+2026-12-01 11:20:34 | INFO | [DONE]  scenario_b_variance | seed=2045 | 18.5s | ep(MSE=46,ES=201) | SW2(E=0.385, F=0.386, C=0.388, MSE=0.387, ES=0.377, O=0.223)
+2026-12-01 11:20:34 | INFO | [START] scenario_c_correlation | seed=2036
+2026-12-01 11:21:00 | INFO | [DONE]  scenario_c_correlation | seed=2036 | 26.3s | ep(MSE=299,ES=299) | SW2(E=0.112, F=0.112, C=0.112, MSE=0.112, ES=0.112, O=0.112)
+2026-12-01 11:21:00 | INFO | [START] scenario_c_correlation | seed=2037
+2026-12-01 11:21:27 | INFO | [DONE]  scenario_c_correlation | seed=2037 | 26.5s | ep(MSE=300,ES=298) | SW2(E=0.113, F=0.113, C=0.113, MSE=0.113, ES=0.113, O=0.113)
+2026-12-01 11:21:27 | INFO | [START] scenario_c_correlation | seed=2038
+2026-12-01 11:21:53 | INFO | [DONE]  scenario_c_correlation | seed=2038 | 25.8s | ep(MSE=255,ES=292) | SW2(E=0.108, F=0.108, C=0.108, MSE=0.108, ES=0.108, O=0.108)
+2026-12-01 11:21:53 | INFO | [START] scenario_c_correlation | seed=2039
+2026-12-01 11:22:18 | INFO | [DONE]  scenario_c_correlation | seed=2039 | 25.5s | ep(MSE=232,ES=299) | SW2(E=0.114, F=0.114, C=0.114, MSE=0.114, ES=0.114, O=0.114)
+2026-12-01 11:22:18 | INFO | [START] scenario_c_correlation | seed=2040
+2026-12-01 11:22:44 | INFO | [DONE]  scenario_c_correlation | seed=2040 | 26.0s | ep(MSE=300,ES=295) | SW2(E=0.110, F=0.110, C=0.110, MSE=0.111, ES=0.111, O=0.110)
+2026-12-01 11:22:44 | INFO | [START] scenario_c_correlation | seed=2041
+2026-12-01 11:23:10 | INFO | [DONE]  scenario_c_correlation | seed=2041 | 25.6s | ep(MSE=247,ES=300) | SW2(E=0.109, F=0.109, C=0.109, MSE=0.109, ES=0.109, O=0.109)
+2026-12-01 11:23:10 | INFO | [START] scenario_c_correlation | seed=2042
+2026-12-01 11:23:36 | INFO | [DONE]  scenario_c_correlation | seed=2042 | 26.2s | ep(MSE=299,ES=298) | SW2(E=0.114, F=0.113, C=0.114, MSE=0.114, ES=0.113, O=0.113)
+2026-12-01 11:23:36 | INFO | [START] scenario_c_correlation | seed=2043
+2026-12-01 11:24:02 | INFO | [DONE]  scenario_c_correlation | seed=2043 | 26.2s | ep(MSE=298,ES=298) | SW2(E=0.111, F=0.111, C=0.111, MSE=0.111, ES=0.111, O=0.111)
+2026-12-01 11:24:02 | INFO | [START] scenario_c_correlation | seed=2044
+2026-12-01 11:24:28 | INFO | [DONE]  scenario_c_correlation | seed=2044 | 25.7s | ep(MSE=276,ES=298) | SW2(E=0.110, F=0.110, C=0.110, MSE=0.110, ES=0.110, O=0.110)
+2026-12-01 11:24:28 | INFO | [START] scenario_c_correlation | seed=2045
+2026-12-01 11:24:53 | INFO | [DONE]  scenario_c_correlation | seed=2045 | 25.2s | ep(MSE=299,ES=299) | SW2(E=0.110, F=0.111, C=0.111, MSE=0.113, ES=0.112, O=0.111)
+2026-12-01 11:24:53 | INFO | [START] scenario_d_tails | seed=2036
+2026-12-01 11:25:20 | INFO | [DONE]  scenario_d_tails | seed=2036 | 27.0s | ep(MSE=300,ES=300) | SW2(E=0.278, F=0.232, C=0.275, MSE=0.246, ES=0.253, O=0.232)
+2026-12-01 11:25:20 | INFO | [START] scenario_d_tails | seed=2037
+2026-12-01 11:25:46 | INFO | [DONE]  scenario_d_tails | seed=2037 | 25.5s | ep(MSE=298,ES=298) | SW2(E=0.206, F=0.215, C=0.215, MSE=0.209, ES=0.218, O=0.217)
+2026-12-01 11:25:46 | INFO | [START] scenario_d_tails | seed=2038
+2026-12-01 11:26:08 | INFO | [DONE]  scenario_d_tails | seed=2038 | 22.2s | ep(MSE=111,ES=297) | SW2(E=0.219, F=0.221, C=0.219, MSE=0.220, ES=0.218, O=0.215)
+2026-12-01 11:26:08 | INFO | [START] scenario_d_tails | seed=2039
+2026-12-01 11:26:34 | INFO | [DONE]  scenario_d_tails | seed=2039 | 26.5s | ep(MSE=300,ES=298) | SW2(E=0.219, F=0.219, C=0.219, MSE=0.224, ES=0.225, O=0.219)
+2026-12-01 11:26:34 | INFO | [START] scenario_d_tails | seed=2040
+2026-12-01 11:26:58 | INFO | [DONE]  scenario_d_tails | seed=2040 | 24.0s | ep(MSE=189,ES=299) | SW2(E=0.211, F=0.214, C=0.211, MSE=0.215, ES=0.215, O=0.211)
+2026-12-01 11:26:58 | INFO | [START] scenario_d_tails | seed=2041
+2026-12-01 11:27:25 | INFO | [DONE]  scenario_d_tails | seed=2041 | 26.8s | ep(MSE=284,ES=279) | SW2(E=0.205, F=0.205, C=0.205, MSE=0.205, ES=0.205, O=0.210)
+2026-12-01 11:27:25 | INFO | [START] scenario_d_tails | seed=2042
+2026-12-01 11:27:52 | INFO | [DONE]  scenario_d_tails | seed=2042 | 26.5s | ep(MSE=299,ES=295) | SW2(E=0.244, F=0.238, C=0.265, MSE=0.249, ES=0.246, O=0.236)
+2026-12-01 11:27:52 | INFO | [START] scenario_d_tails | seed=2043
+2026-12-01 11:28:18 | INFO | [DONE]  scenario_d_tails | seed=2043 | 26.5s | ep(MSE=298,ES=294) | SW2(E=0.207, F=0.207, C=0.207, MSE=0.210, ES=0.209, O=0.211)
+2026-12-01 11:28:18 | INFO | [START] scenario_d_tails | seed=2044
+2026-12-01 11:28:45 | INFO | [DONE]  scenario_d_tails | seed=2044 | 26.5s | ep(MSE=299,ES=284) | SW2(E=0.213, F=0.213, C=0.213, MSE=0.213, ES=0.215, O=0.214)
+2026-12-01 11:28:45 | INFO | [START] scenario_d_tails | seed=2045
+2026-12-01 11:29:10 | INFO | [DONE]  scenario_d_tails | seed=2045 | 25.4s | ep(MSE=242,ES=300) | SW2(E=0.207, F=0.208, C=0.208, MSE=0.207, ES=0.207, O=0.216)
+2026-12-01 11:29:11 | INFO | [ABLATION E] Running Oracle Monte Carlo convergence check...
+2026-12-01 11:30:48 | INFO | [ABLATION E] Saved mc_oracle_convergence.csv (144 rows).
+2026-12-01 11:30:48 | INFO | Finished DCLF-MVP1.1 run | completed=40 | failed=0 | is_complete=True

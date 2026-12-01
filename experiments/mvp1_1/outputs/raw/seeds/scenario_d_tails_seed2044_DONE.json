@@ -1,0 +1,24 @@
+{
+  "scenario": "scenario_d_tails",
+  "seed": 2044,
+  "status": "completed",
+  "elapsed_seconds": 26.47,
+  "mse_best_epoch": 299,
+  "es_best_epoch": 284,
+  "selected_taus": {
+    "euclidean": 1.6,
+    "stft": 1.6,
+    "concat_euclidean": 1.6,
+    "mse_metric": 1.6,
+    "es_metric": 0.4,
+    "posterior_oracle": 0.2
+  },
+  "posterior_sw2": {
+    "euclidean": 0.21341753140666422,
+    "stft": 0.21347860904124139,
+    "concat_euclidean": 0.21341969963332152,
+    "mse_metric": 0.21337635480078043,
+    "es_metric": 0.21495423947176942,
+    "posterior_oracle": 0.21443643208440952
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "experiment_name": "DCLF-MVP1.1",
+  "description": "Future Conditional Distribution Structure Identification",
+  "git_commit": "f2bc849c7429a7709f6d9b1ea3dd8790d77823ea",
+  "python_version": "3.11.18",
+  "torch_version": "2.14.1+cu126",
+  "cuda_runtime_version": "12.6",
+  "gpu_model": "NVIDIA GeForce RTX 4090",
+  "device_used": "cuda:0",
+  "calibrated_signal_amplitude": 1.6598245878005398,
+  "pilot_normalized_posterior_entropy": 0.4999999996621183,
+  "scenarios": [
+    "scenario_a_mean",
+    "scenario_b_variance",
+    "scenario_c_correlation",
+    "scenario_d_tails"
+  ],
+  "seeds": [
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045
+  ],
+  "start_time": "2026-12-01T11:13:45",
+  "end_time": "2026-12-01T11:30:48",
+  "completed_count": 40,
+  "failed_count": 0,
+  "is_complete": true,
+  "failed_tasks": [],
+  "config": {
+    "experiment": {
+      "name": "DCLF-MVP1.1",
+      "description": "Future Conditional Distribution Structure Identification",
+      "output_dir": "experiments/mvp1_1/outputs",
+      "reports_dir": "experiments/mvp1_1/reports"
+    },
+    "data": {
+      "n_states": 5,
+      "history_length": 64,
+      "history_channels": 4,
+      "signal_channels": 2,
+      "prediction_length": 32,
+      "prediction_channels": 4,
+      "metric_train_size": 1200,
+      "reference_size": 600,
+      "validation_size": 400,
+      "test_size": 600,
+      "prior": "uniform",
+      "history_noise": "calibrated",
+      "balanced_states": true,
+      "template_seed": 20261101,
+      "pilot_seed": 20261199,
+      "pilot_size": 2000,
+      "target_norm_entropy": 0.5,
+      "entropy_bounds": [
+        0.35,
+        0.65
+      ],
+      "signal_noise_std": 1.0,
+      "nuisance_noise_std": 1.5,
+      "base_future_ar1": 0.5,
+      "base_future_channel_corr": 0.3,
+      "scenarios": {
+        "scenario_a_mean": {
+          "enabled": true,
+          "display_name": "Scenario A: Conditional Mean",
+          "short_name": "A: Mean",
+          "a_coeffs": [
+            -1.0,
+            -0.5,
+            0.0,
+            0.5,
+            1.0
+          ],
+          "b_coeffs": [
+            0.5,
+            -0.5,
+            0.0,
+            -0.5,
+            0.5
+          ],
+          "mean_scale": 1.5
+        },
+        "scenario_b_variance": {
+          "enabled": true,
+          "display_name": "Scenario B: Conditional Variance",
+          "short_name": "B: Variance",
+          "sigmas": [
+            0.5,
+            0.8,
+            1.0,
+            1.5,
+            2.0
+          ]
+        },
+        "scenario_c_correlation": {
+          "enabled": true,
+          "display_name": "Scenario C: Temporal Correlation",
+          "short_name": "C: Correlation",
+          "rhos": [
+            -0.7,
+            -0.35,
+            0.0,
+            0.35,
+            0.7
+          ]
+        },
+        "scenario_d_tails": {
+          "enabled": true,
+          "display_name": "Scenario D: Non-Gaussian Tails",
+          "short_name": "D: Tails",
+          "nus": [
+            3.0,
+            4.0,
+            5.0,
+            8.0,
+            null
+          ]
+        }
+      }
+    },
+    "features": {
+      "stft": {
+        "nperseg": 16,
+        "noverlap": 8,
+        "window": "hann",
+        "feature": "log1p_magnitude",
+        "boundary": "zeros",
+        "padded": true
+      },
+      "std_eps": 1e-06
+    },
+    "training": {
+      "seeds": [
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ],
+      "max_epochs": 300,
+      "patience": 30,
+      "min_delta": 1e-06,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "grad_clip_norm": 5.0,
+      "reg_lambda": 0.002,
+      "group_reg_weight": 0.1,
+      "train_temperatures": [
+        0.1,
+        0.2,
+        0.4
+      ],
+      "tau_candidates": [
+        0.05,
+        0.1,
+        0.2,
+        0.4,
+        0.8,
+        1.6
+      ]
+    },
+    "evaluation": {
+      "oracle_projection_count": 16,
+      "oracle_distance_samples": 128,
+      "posterior_eval_projections": 64,
+      "posterior_eval_samples": 512,
+      "quantile_grid_points": 256,
+      "projection_seed": 20261201,
+      "variogram_p": 0.5,
+      "variogram_lags": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "tail_quantiles": [
+        0.01,
+        0.05,
+        0.95,
+        0.99
+      ],
+      "recall_k": 30,
+      "primary_metric": "posterior_sw2",
+      "confidence_level": 0.95,
+      "bootstrap_resamples": 10000,
+      "hierarchical_bootstrap_resamples": 2000,
+      "bootstrap_seed": 20261202,
+      "methods": [
+        "euclidean",
+        "stft",
+        "concat_euclidean",
+        "mse_metric",
+        "es_metric",
+        "posterior_oracle"
+      ]
+    },
+    "ablations": {
+      "hard_topk_values": [
+        10,
+        30,
+        50
+      ],
+      "mc_convergence_queries": 100,
+      "mc_convergence_projections": [
+        16,
+        32,
+        64
+      ],
+      "mc_convergence_samples": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "mc_convergence_seeds": [
+        20261201,
+        20261202,
+        20261203
+      ]
+    },
+    "device": {
+      "accelerator": "auto",
+      "resume": true
+    }
+  }
+}
