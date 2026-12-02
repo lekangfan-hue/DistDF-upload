@@ -1,0 +1,109 @@
+{
+  "timestamp_utc": "2026-12-01T09:17:43.946945+00:00",
+  "git": {
+    "branch": "main",
+    "head_commit": "78438499f90094999985d0ba25a282cc50d522cc",
+    "head_subject": "Add DCLF-MVP1.2 Analytic Posterior Oracle validation and 10-seed re-evaluation",
+    "commit_history_top5": [
+      "7843849 Add DCLF-MVP1.2 Analytic Posterior Oracle validation and 10-seed re-evaluation",
+      "11e50d2 feat(DCLF-MVP1.1): add future conditional distribution structure identification experiment",
+      "f2bc849 feat(DCLF-MVP1): complete local future conditional distribution estimation experiment"
+    ],
+    "mvp1_1_clean": true,
+    "mvp1_2_clean": true,
+    "mvp1_core_clean": true
+  },
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "gpu_count": 1
+  },
+  "historical_manifests": {
+    "mvp1_1_git_commit": "f2bc849c7429a7709f6d9b1ea3dd8790d77823ea",
+    "mvp1_1_completed": 40,
+    "mvp1_2_git_commit": "11e50d28e3fa50b18f94a6897d4d9ca61654ca31",
+    "mvp1_2_completed": 40,
+    "mvp1_2_hash_mismatches": [
+      "DIFF: experiments/mvp1_2_oracle_validation/scripts/generate_report.py (manifest=e4044d7f208a vs disk=017018a24e94)"
+    ]
+  },
+  "weights_audit": {
+    "expected": 80,
+    "valid": 80,
+    "invalid": []
+  },
+  "historical_data_spec": {
+    "history_length": 64,
+    "history_channels": 4,
+    "prediction_length": 32,
+    "prediction_channels": 4,
+    "n_states": 5,
+    "metric_train_size": 1200,
+    "reference_size": 600,
+    "validation_size": 400,
+    "test_size": 600,
+    "seeds": [
+      2036,
+      2037,
+      2038,
+      2039,
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045
+    ]
+  },
+  "scenario_b_baseline_check": {
+    "mse_local_sw2": 0.3670585014936513,
+    "es_local_sw2": 0.35558338911481024,
+    "mse_spearman": 0.04541393121462374,
+    "es_spearman": 0.10653873053351073,
+    "mse_recall30": 0.061433333333333326,
+    "es_recall30": 0.07509444444444444
+  },
+  "hashes": {
+    "mvp1_1": {
+      "experiments/mvp1_1/config/mvp1_1.yaml": "f90f7a9015b79c16ebccee24206e218faceb63ae8861670e27b4709e263e661b",
+      "experiments/mvp1_1/src/__init__.py": "e37a808bb352cfc8c306c6393173285b3a86328ef358c645b811b49950052517",
+      "experiments/mvp1_1/src/data_generators.py": "3c3ae935b983f9a9f32802e4b98b05670f73b216873a54ff9d3a6fe2cca76840",
+      "experiments/mvp1_1/src/distribution_metrics.py": "a0d01b258fe21b0e78187a7e38cef13a712cc2ad013117e8f0182a4a4553209d",
+      "experiments/mvp1_1/src/experiment_runner.py": "24daa000112a334da0b3a908cd93b5d2e7b8b1ef1efd6b5d44a8bdf2bf874f35",
+      "experiments/mvp1_1/src/feature_extractor.py": "636368ae535b845453e65988f087365655c6ffe7609f2b5799592e4e6f8fb9d6",
+      "experiments/mvp1_1/src/metric_methods.py": "11f61eef915825bb351797f0b8563c18f6030ff71c951d78627a302db6496003",
+      "experiments/mvp1_1/src/posterior_oracle.py": "dc779aa7ce775a700642e36449bc28a818038b27514bcd5013d5a9e34cfa5ffa",
+      "experiments/mvp1_1/src/statistical_tests.py": "c72e6f3eac3622d995fc3ce804419c199b60a4bfdbd5e241ba0c127873fd7909",
+      "experiments/mvp1_1/scripts/analyze_results.py": "886134660f3d02615aefbca22a2792ab4edec8a0b2e7de4a3ac8f9bfbd722a5d",
+      "experiments/mvp1_1/scripts/generate_report.py": "2247669597b2325ee7a0fd5aab57e7086de214d21e6fa35e4d76a1431a0392e4",
+      "experiments/mvp1_1/scripts/run_all_experiments.py": "83284e8ba7ee1e73230b1254fe8e41b6bacbcaefb2f8ef8f223dde9a80cf9784",
+      "experiments/mvp1_1/scripts/run_smoke_test.py": "7020114789d53600734333f8c3690186248ff00eef572b38b65e61c540d147a7"
+    },
+    "mvp1_2": {
+      "experiments/mvp1_2_oracle_validation/config/oracle_validation.yaml": "464b3ba2c50870b00772c7f23b619ff11f69ff9fcd294ab57b58a48363a44ce9",
+      "experiments/mvp1_2_oracle_validation/src/__init__.py": "278649e51911e510b3ddca759b2f69d310cddbc01e5e14ac92f1dd28b09e40c0",
+      "experiments/mvp1_2_oracle_validation/src/analytic_sliced_wasserstein.py": "37807e569f50814013dc015d8defd1dbddc9e6e4fb601bc6074e9e0096c81210",
+      "experiments/mvp1_2_oracle_validation/src/distance_alignment.py": "9bc8b108b354f0ede3b7de5c4bb309840a0406798c6a4eafc0eccd1c45aeb1fb",
+      "experiments/mvp1_2_oracle_validation/src/metric_re_evaluation.py": "71e5307d89e8191697f57225ae826dca23b8b73cd29f33c83097ab02ff9c099a",
+      "experiments/mvp1_2_oracle_validation/src/numerical_validation.py": "82315d70b9d895796d7e2c74194d3f45611a09a2fe09b1eb469c714338ce6168",
+      "experiments/mvp1_2_oracle_validation/src/oracle_validation.py": "f684b9e06352a31edccf48d0f94e7dd4a8ba8dd44091204feb3cfc1d74f5f60f",
+      "experiments/mvp1_2_oracle_validation/src/posterior_cdf.py": "69202c368fb078eb9527c7ea49cdbb5b24a03bf4cd9a4e780e66119d5b2bc6ad",
+      "experiments/mvp1_2_oracle_validation/src/posterior_quantile.py": "ba825261144b35bc706a187efbc574dbe6fd0bad96026b48f4d979a408d18974",
+      "experiments/mvp1_2_oracle_validation/src/statistical_analysis.py": "8c63f77a6911cabb6bdeb35d47534bec0a58b87285cf407318d6f3fb044e0281",
+      "experiments/mvp1_2_oracle_validation/scripts/audit_mvp1_1.py": "36beb37ce9978151a97d9869fd58efe0481751f7ae755130c1219b1792126914",
+      "experiments/mvp1_2_oracle_validation/scripts/generate_report.py": "017018a24e9474cb70913d4ea2c13518e7f064b00b9ce573387f0e595091155a",
+      "experiments/mvp1_2_oracle_validation/scripts/run_convergence.py": "6bfd98d1a71c0029c61f2f1dc31a594d133865c2dafb3a17afa10caced97be7b",
+      "experiments/mvp1_2_oracle_validation/scripts/run_metric_reevaluation.py": "2625991f732b24542610302797c3812e839eeefcd2f1c3ddd3dc1eb6c0e3c817",
+      "experiments/mvp1_2_oracle_validation/scripts/run_oracle_tests.py": "3b48682b8035931ce36318229000ba55b5315036b447c0d19ea987a93930c0c4"
+    },
+    "mvp1_3_configs": {
+      "experiments/mvp1_3_structure_scoring/config/experiment_config.yaml": "8c09777e49b8c24a480fad976f8128063b929dfd15fdb469ee971cc38006e859",
+      "experiments/mvp1_3_structure_scoring/config/metric_config.yaml": "050dd33d16df3c0cd9cce4598b22c93f855147d97f8cb85679e9c63acc87fe16",
+      "experiments/mvp1_3_structure_scoring/config/oracle_config.yaml": "46b3117b959686ca3b8cab33d9c70728bf06664d56963027b0b4cc9d5c8bff5a",
+      "experiments/mvp1_3_structure_scoring/config/score_config.yaml": "ff9aea07dd753e3eee1140c77e1f715e467e9e6fe43bd162d3ec97d0e2961d7f"
+    }
+  }
+}

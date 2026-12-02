@@ -1,0 +1,41 @@
+# DCLF-MVP-1.3 Four Structure-Sensitive Proper Scoring Rules Configuration
+scoring:
+  negative_tolerance: 1.0e-9
+  normalization_eps: 1.0e-12
+
+  energy_score:
+    beta: 1.0
+    qmc_power_levels: [12, 14, 16, 18]
+    qmc_primary_power: 18
+    qmc_scrambles: 4
+    qmc_batch_size: 32768
+    qmc_seed: 20261301
+
+  variogram_score:
+    p: 1.0
+    temporal_lags: [1, 2, 4, 8, 16]
+    normalize_per_lag: true
+    include_cross_variable_pairs: true
+    cross_variable_aux_weight: 0.25
+
+  quantile_score:
+    levels: [0.01, 0.05, 0.10, 0.50, 0.90, 0.95, 0.99]
+    uniform_weights: true
+
+  tail_crps:
+    kappa: 4.0
+    kappa_sensitivity: [1.0, 2.0, 4.0, 8.0]
+    quadrature_nodes_per_interval: 32
+    tail_threshold: 0.10
+
+  combination_weights:
+    es_vs:
+      es: 0.5
+      vs: 0.5
+    es_tw:
+      es: 0.5
+      tw: 0.5
+    fcdm:
+      es: 0.3333333333333333
+      vs: 0.3333333333333333
+      tw: 0.3333333333333333

@@ -1,0 +1,47 @@
+# DCLF-MVP-1.3 Metric Learning Configuration
+# Historical baselines M0 (Euclidean) & M1 (MSE-Metric) preserve exact MVP-1.1/1.2 implementation & weights.
+# New Oracle-supervised methods M2-M7 (and auxiliary Mean-only-Control) share identical unified architecture.
+metric:
+  methods:
+    - "euclidean"         # M0: Fixed historical Euclidean (preserved from MVP-1.1/1.2)
+    - "mse_metric"        # M1: Original MVP-1.1/1.2 TwoLevelDiagonalMetric MSE weights (read-only)
+    - "es_metric"         # M2: Unified encoder trained on D_ES
+    - "vs_metric"         # M3: Unified encoder trained on D_VS
+    - "tw_metric"         # M4: Unified encoder trained on D_TW
+    - "es_vs_metric"      # M5: Unified encoder trained on 0.5*D_ES + 0.5*D_VS
+    - "es_tw_metric"      # M6: Unified encoder trained on 0.5*D_ES + 0.5*D_TW
+    - "fcdm"              # M7: Unified encoder trained on (D_ES + D_VS + D_TW)/3
+
+  auxiliary_controls:
+    - "mean_only_control" # Same unified encoder trained on ||mu(X_i) - mu(X_j)||_2^2 (never replaces M1)
+
+  architecture:
+    # Input dimension matches preserved MVP-1.1/1.2 historical window (64 x 4 = 256 raw + 112 STFT = 368)
+    use_stft_features: true
+    hidden_dim: 128
+    embedding_dim: 32
+    dropout: 0.0
+
+  training:
+    pairwise_loss: "huber_log"
+    huber_delta: 0.5
+    rank_loss_weight: 0.5
+    rank_loss_alpha_grid: [0.0, 0.25, 0.5, 1.0]
+    rank_margin: 0.1
+    epochs: 200
+    batch_size: 256
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    optimizer: "AdamW"
+    early_stopping_patience: 40
+
+  pair_sampling:
+    # Unified deterministic pair & triplet set shared identically across M2-M7
+    pairs_per_epoch: 50000
+    triplets_per_epoch: 25000
+    positive_fraction: 0.5
+    negative_fraction: 0.5
+    triplet_sampling: true
+    val_pairs: 20000
+    val_triplets: 10000
+    sampler_seed_offset: 7000

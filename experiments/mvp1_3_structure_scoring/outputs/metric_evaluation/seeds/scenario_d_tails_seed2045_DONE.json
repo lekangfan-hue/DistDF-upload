@@ -1,0 +1,30 @@
+{
+  "scenario": "scenario_d_tails",
+  "seed": 2045,
+  "oracle_sec": 39.18,
+  "total_sec": 257.34,
+  "local_sw2": {
+    "euclidean": 0.14021266129608156,
+    "mse_metric": 0.13878964705475652,
+    "es_metric": 0.13983521708066743,
+    "vs_metric": 0.1393797257552978,
+    "tw_metric": 0.1398149840629047,
+    "es_vs_metric": 0.13962470908273852,
+    "es_tw_metric": 0.13980146343113287,
+    "fcdm": 0.13968230603238596,
+    "mean_only_control": 0.14086048617773367,
+    "posterior_oracle": 0.1389780321784201
+  },
+  "distance_spearman": {
+    "euclidean": 0.05846525619978574,
+    "mse_metric": 0.014654008298171197,
+    "es_metric": 0.5903228790450343,
+    "vs_metric": 0.5838370077879845,
+    "tw_metric": 0.5893399591850716,
+    "es_vs_metric": 0.5875613896149711,
+    "es_tw_metric": 0.5913871227420076,
+    "fcdm": 0.5881131143882805,
+    "mean_only_control": 0.000607932614627633,
+    "posterior_oracle": 0.9999999999999998
+  }
+}

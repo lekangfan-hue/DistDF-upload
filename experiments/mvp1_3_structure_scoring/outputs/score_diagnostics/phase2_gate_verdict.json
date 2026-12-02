@@ -1,0 +1,7 @@
+{
+  "vs_identifies_c_spearman": 0.9811403177789095,
+  "vs_identifies_c_auc": 0.720580924264412,
+  "tw_identifies_d_spearman": 0.9934111090287951,
+  "tw_identifies_d_auc": 0.6838093131235661,
+  "gate_passed": true
+}

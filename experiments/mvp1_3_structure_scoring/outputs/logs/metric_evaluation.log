@@ -1,0 +1,99 @@
+2026-12-01 19:03:17 | INFO | ==========================================================================
+2026-12-01 19:03:17 | INFO | DCLF-MVP-1.3 Phase 4 Metric Evaluation | Device=cuda:0 (NVIDIA GeForce RTX 4090) | M=256, L=1024
+2026-12-01 19:03:17 | INFO | Scenarios=['scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045] | Methods=['euclidean', 'mse_metric', 'es_metric', 'vs_metric', 'tw_metric', 'es_vs_metric', 'es_tw_metric', 'fcdm', 'mean_only_control', 'posterior_oracle']
+2026-12-01 19:03:17 | INFO | ==========================================================================
+2026-12-01 19:03:17 | INFO | ==========================================================================
+2026-12-01 19:03:17 | INFO | DCLF-MVP-1.3 Phase 4 Metric Evaluation | Device=cuda:0 (NVIDIA GeForce RTX 4090) | M=256, L=1024
+2026-12-01 19:03:17 | INFO | Scenarios=['scenario_a_mean', 'scenario_b_variance'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045] | Methods=['euclidean', 'mse_metric', 'es_metric', 'vs_metric', 'tw_metric', 'es_vs_metric', 'es_tw_metric', 'fcdm', 'mean_only_control', 'posterior_oracle']
+2026-12-01 19:03:17 | INFO | ==========================================================================
+2026-12-01 19:05:45 | INFO | [EVAL DONE] scenario_c_correlation | seed=2036 | 147.1s (orc=90.1s) | Sp(ES=0.655, VS=0.653, TW=0.028, FCDM=0.648) | SW2(ES=0.080, FCDM=0.080, O=0.079)
+2026-12-01 19:06:50 | INFO | [EVAL DONE] scenario_a_mean | seed=2036 | 212.6s (orc=84.5s) | Sp(ES=0.693, VS=0.367, TW=0.709, FCDM=0.686) | SW2(ES=0.510, FCDM=0.494, O=0.280)
+2026-12-01 19:07:21 | INFO | [EVAL DONE] scenario_c_correlation | seed=2037 | 96.8s (orc=37.2s) | Sp(ES=0.596, VS=0.606, TW=-0.014, FCDM=0.598) | SW2(ES=0.082, FCDM=0.081, O=0.081)
+2026-12-01 19:08:59 | INFO | [EVAL DONE] scenario_c_correlation | seed=2038 | 97.9s (orc=40.5s) | Sp(ES=0.620, VS=0.617, TW=0.018, FCDM=0.614) | SW2(ES=0.081, FCDM=0.080, O=0.081)
+2026-12-01 19:09:43 | INFO | [EVAL DONE] scenario_a_mean | seed=2037 | 172.6s (orc=36.6s) | Sp(ES=0.662, VS=0.340, TW=0.672, FCDM=0.635) | SW2(ES=0.531, FCDM=0.525, O=0.291)
+2026-12-01 19:10:43 | INFO | [EVAL DONE] scenario_c_correlation | seed=2039 | 104.1s (orc=39.9s) | Sp(ES=0.620, VS=0.627, TW=0.011, FCDM=0.620) | SW2(ES=0.084, FCDM=0.084, O=0.083)
+2026-12-01 19:12:19 | INFO | [EVAL DONE] scenario_c_correlation | seed=2040 | 95.5s (orc=38.7s) | Sp(ES=0.641, VS=0.636, TW=0.020, FCDM=0.639) | SW2(ES=0.079, FCDM=0.079, O=0.079)
+2026-12-01 19:12:25 | INFO | [EVAL DONE] scenario_a_mean | seed=2038 | 162.1s (orc=37.6s) | Sp(ES=0.669, VS=0.312, TW=0.677, FCDM=0.651) | SW2(ES=0.518, FCDM=0.510, O=0.291)
+2026-12-01 19:14:35 | INFO | [EVAL DONE] scenario_c_correlation | seed=2041 | 135.6s (orc=75.2s) | Sp(ES=0.610, VS=0.618, TW=-0.003, FCDM=0.614) | SW2(ES=0.078, FCDM=0.078, O=0.077)
+2026-12-01 19:15:48 | INFO | [EVAL DONE] scenario_a_mean | seed=2039 | 203.1s (orc=75.8s) | Sp(ES=0.681, VS=0.340, TW=0.696, FCDM=0.663) | SW2(ES=0.514, FCDM=0.493, O=0.268)
+2026-12-01 19:16:10 | INFO | [EVAL DONE] scenario_c_correlation | seed=2042 | 95.9s (orc=39.3s) | Sp(ES=0.643, VS=0.631, TW=-0.010, FCDM=0.633) | SW2(ES=0.080, FCDM=0.080, O=0.079)
+2026-12-01 19:17:46 | INFO | [EVAL DONE] scenario_c_correlation | seed=2043 | 95.6s (orc=38.3s) | Sp(ES=0.651, VS=0.647, TW=0.014, FCDM=0.645) | SW2(ES=0.081, FCDM=0.080, O=0.080)
+2026-12-01 19:18:37 | INFO | [EVAL DONE] scenario_a_mean | seed=2040 | 169.4s (orc=38.0s) | Sp(ES=0.687, VS=0.331, TW=0.703, FCDM=0.652) | SW2(ES=0.537, FCDM=0.534, O=0.296)
+2026-12-01 19:19:27 | INFO | [EVAL DONE] scenario_c_correlation | seed=2044 | 101.3s (orc=39.4s) | Sp(ES=0.611, VS=0.612, TW=0.020, FCDM=0.607) | SW2(ES=0.080, FCDM=0.080, O=0.079)
+2026-12-01 19:21:03 | INFO | [EVAL DONE] scenario_c_correlation | seed=2045 | 95.8s (orc=38.5s) | Sp(ES=0.619, VS=0.618, TW=0.011, FCDM=0.611) | SW2(ES=0.081, FCDM=0.081, O=0.080)
+2026-12-01 19:21:19 | INFO | [EVAL DONE] scenario_a_mean | seed=2041 | 161.3s (orc=36.2s) | Sp(ES=0.669, VS=0.327, TW=0.680, FCDM=0.647) | SW2(ES=0.517, FCDM=0.512, O=0.291)
+2026-12-01 19:24:12 | INFO | [EVAL DONE] scenario_a_mean | seed=2042 | 173.4s (orc=61.7s) | Sp(ES=0.687, VS=0.331, TW=0.697, FCDM=0.654) | SW2(ES=0.546, FCDM=0.541, O=0.307)
+2026-12-01 19:26:12 | INFO | [EVAL DONE] scenario_d_tails | seed=2036 | 309.0s (orc=69.0s) | Sp(ES=0.616, VS=0.609, TW=0.617, FCDM=0.614) | SW2(ES=0.268, FCDM=0.267, O=0.267)
+2026-12-01 19:26:41 | INFO | [EVAL DONE] scenario_a_mean | seed=2043 | 148.6s (orc=37.0s) | Sp(ES=0.679, VS=0.326, TW=0.680, FCDM=0.679) | SW2(ES=0.520, FCDM=0.506, O=0.282)
+2026-12-01 19:29:09 | INFO | [EVAL DONE] scenario_a_mean | seed=2044 | 148.5s (orc=36.6s) | Sp(ES=0.664, VS=0.332, TW=0.672, FCDM=0.652) | SW2(ES=0.531, FCDM=0.514, O=0.298)
+2026-12-01 19:31:01 | INFO | [EVAL DONE] scenario_d_tails | seed=2037 | 288.8s (orc=44.4s) | Sp(ES=0.563, VS=0.566, TW=0.564, FCDM=0.564) | SW2(ES=0.148, FCDM=0.149, O=0.147)
+2026-12-01 19:31:38 | INFO | [EVAL DONE] scenario_a_mean | seed=2045 | 148.5s (orc=35.7s) | Sp(ES=0.666, VS=0.312, TW=0.692, FCDM=0.646) | SW2(ES=0.517, FCDM=0.502, O=0.290)
+2026-12-01 19:33:03 | INFO | [EVAL DONE] scenario_b_variance | seed=2036 | 85.6s (orc=30.5s) | Sp(ES=0.597, VS=0.603, TW=0.607, FCDM=0.604) | SW2(ES=0.265, FCDM=0.262, O=0.187)
+2026-12-01 19:34:17 | INFO | [EVAL DONE] scenario_b_variance | seed=2037 | 74.1s (orc=19.0s) | Sp(ES=0.567, VS=0.564, TW=0.580, FCDM=0.569) | SW2(ES=0.267, FCDM=0.264, O=0.190)
+2026-12-01 19:35:32 | INFO | [EVAL DONE] scenario_b_variance | seed=2038 | 74.6s (orc=19.8s) | Sp(ES=0.549, VS=0.544, TW=0.560, FCDM=0.547) | SW2(ES=0.279, FCDM=0.278, O=0.204)
+2026-12-01 19:36:11 | INFO | [EVAL DONE] scenario_d_tails | seed=2038 | 309.5s (orc=52.2s) | Sp(ES=0.582, VS=0.572, TW=0.585, FCDM=0.582) | SW2(ES=0.141, FCDM=0.142, O=0.138)
+2026-12-01 19:36:49 | INFO | [EVAL DONE] scenario_b_variance | seed=2039 | 77.2s (orc=19.3s) | Sp(ES=0.579, VS=0.578, TW=0.588, FCDM=0.574) | SW2(ES=0.273, FCDM=0.275, O=0.193)
+2026-12-01 19:38:12 | INFO | [EVAL DONE] scenario_b_variance | seed=2040 | 83.0s (orc=27.9s) | Sp(ES=0.586, VS=0.588, TW=0.609, FCDM=0.593) | SW2(ES=0.273, FCDM=0.271, O=0.203)
+2026-12-01 19:39:27 | INFO | [EVAL DONE] scenario_b_variance | seed=2041 | 74.9s (orc=20.1s) | Sp(ES=0.545, VS=0.558, TW=0.559, FCDM=0.555) | SW2(ES=0.261, FCDM=0.260, O=0.186)
+2026-12-01 19:40:42 | INFO | [EVAL DONE] scenario_b_variance | seed=2042 | 75.0s (orc=19.9s) | Sp(ES=0.592, VS=0.585, TW=0.594, FCDM=0.593) | SW2(ES=0.272, FCDM=0.271, O=0.210)
+2026-12-01 19:41:19 | INFO | [EVAL DONE] scenario_d_tails | seed=2039 | 307.9s (orc=50.8s) | Sp(ES=0.581, VS=0.571, TW=0.584, FCDM=0.581) | SW2(ES=0.181, FCDM=0.180, O=0.163)
+2026-12-01 19:42:00 | INFO | [EVAL DONE] scenario_b_variance | seed=2043 | 77.6s (orc=19.9s) | Sp(ES=0.604, VS=0.594, TW=0.603, FCDM=0.599) | SW2(ES=0.255, FCDM=0.256, O=0.193)
+2026-12-01 19:43:18 | INFO | [EVAL DONE] scenario_b_variance | seed=2044 | 78.5s (orc=23.4s) | Sp(ES=0.562, VS=0.564, TW=0.571, FCDM=0.570) | SW2(ES=0.270, FCDM=0.269, O=0.197)
+2026-12-01 19:44:32 | INFO | [EVAL DONE] scenario_b_variance | seed=2045 | 74.0s (orc=19.0s) | Sp(ES=0.595, VS=0.592, TW=0.597, FCDM=0.577) | SW2(ES=0.261, FCDM=0.262, O=0.193)
+2026-12-01 19:44:33 | INFO | Aggregated eval_per_seed.csv (34 files) and eval_per_query.csv
+2026-12-01 19:44:33 | INFO | Phase 4 Evaluation finished in 2476.0s | Peak RSS=10236.7MB | Peak GPU=2600.2MB
+2026-12-01 19:46:06 | INFO | [EVAL DONE] scenario_d_tails | seed=2040 | 287.2s (orc=49.2s) | Sp(ES=0.598, VS=0.587, TW=0.596, FCDM=0.593) | SW2(ES=0.156, FCDM=0.156, O=0.150)
+2026-12-01 19:50:26 | INFO | [EVAL DONE] scenario_d_tails | seed=2041 | 260.2s (orc=41.5s) | Sp(ES=0.560, VS=0.554, TW=0.559, FCDM=0.554) | SW2(ES=0.153, FCDM=0.153, O=0.148)
+2026-12-01 19:54:43 | INFO | [EVAL DONE] scenario_d_tails | seed=2042 | 256.6s (orc=40.0s) | Sp(ES=0.601, VS=0.598, TW=0.599, FCDM=0.603) | SW2(ES=0.254, FCDM=0.254, O=0.244)
+2026-12-01 19:59:01 | INFO | [EVAL DONE] scenario_d_tails | seed=2043 | 258.7s (orc=40.9s) | Sp(ES=0.612, VS=0.605, TW=0.614, FCDM=0.615) | SW2(ES=0.136, FCDM=0.136, O=0.139)
+2026-12-01 20:03:20 | INFO | [EVAL DONE] scenario_d_tails | seed=2044 | 259.2s (orc=40.3s) | Sp(ES=0.564, VS=0.559, TW=0.562, FCDM=0.560) | SW2(ES=0.146, FCDM=0.145, O=0.144)
+2026-12-01 20:07:38 | INFO | [EVAL DONE] scenario_d_tails | seed=2045 | 257.3s (orc=39.2s) | Sp(ES=0.590, VS=0.584, TW=0.589, FCDM=0.588) | SW2(ES=0.140, FCDM=0.140, O=0.139)
+2026-12-01 20:07:39 | INFO | Aggregated eval_per_seed.csv (40 files) and eval_per_query.csv
+2026-12-01 20:07:39 | INFO | Phase 4 Evaluation finished in 3861.5s | Peak RSS=10230.9MB | Peak GPU=2600.2MB
+2026-12-01 20:07:41 | INFO | ==========================================================================
+2026-12-01 20:07:41 | INFO | DCLF-MVP-1.3 Phase 4 Metric Evaluation | Device=cuda:0 (NVIDIA GeForce RTX 4090) | M=256, L=1024
+2026-12-01 20:07:41 | INFO | Scenarios=['scenario_a_mean', 'scenario_b_variance', 'scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045] | Methods=['euclidean', 'mse_metric', 'es_metric', 'vs_metric', 'tw_metric', 'es_vs_metric', 'es_tw_metric', 'fcdm', 'mean_only_control', 'posterior_oracle']
+2026-12-01 20:07:41 | INFO | ==========================================================================
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2036 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2037 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2038 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2039 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2040 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2041 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2042 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2043 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2044 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_a_mean | seed=2045 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2036 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2037 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2038 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2039 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2040 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2041 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2042 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2043 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2044 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_b_variance | seed=2045 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2036 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2037 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2038 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2039 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2040 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2041 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2042 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2043 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2044 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_c_correlation | seed=2045 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2036 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2037 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2038 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2039 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2040 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2041 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2042 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2043 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2044 already evaluated
+2026-12-01 20:07:41 | INFO | [SKIP] scenario_d_tails | seed=2045 already evaluated
+2026-12-01 20:07:42 | INFO | Aggregated eval_per_seed.csv (40 files) and eval_per_query.csv
+2026-12-01 20:07:50 | INFO | Statistical analysis completed in 7.4s (40 summary rows, 400 paired rows)
+2026-12-01 20:07:50 | INFO | Phase 4 Evaluation finished in 8.9s | Peak RSS=1077.9MB | Peak GPU=25.3MB
