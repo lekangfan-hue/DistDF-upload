@@ -1,0 +1,10 @@
+{
+  "scenario": "scenario_a_mean",
+  "seed": 2036,
+  "method": "es_metric",
+  "orig_best_val_loss": 0.3301611691713333,
+  "repro_best_val_loss": 0.330191969871521,
+  "abs_diff": 3.0800700187683105e-05,
+  "orig_best_epoch": 47,
+  "repro_best_epoch": 56
+}

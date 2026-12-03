@@ -1,0 +1,34 @@
+# DCLF-MVP-1.4 Statistical Analysis, Sample Complexity & Reporting Configuration
+evaluation:
+  confidence_level: 0.95
+  bootstrap_resamples: 5000
+  hierarchical_bootstrap_resamples: 1000
+  permutation_resamples: 10000
+  bootstrap_seed: 20261401
+  alpha: 0.05
+
+  sample_complexity:
+    rrmse_threshold: 0.10        # 10% RRMSE engineering reference
+    spearman_threshold: 0.90     # 0.90 Spearman engineering reference
+
+  primary_score_comparisons:
+    - ["es", "vs"]
+    - ["es", "tw"]
+    - ["es", "qs"]
+    - ["qs", "tw"]
+
+  primary_fusion_comparisons:
+    - ["F1_equal_3", "F0_es_only"]
+    - ["F2_equal_4", "F0_es_only"]
+    - ["F3_global_oracle_ub", "F0_es_only"]
+    - ["F4_reliability_feasible", "F0_es_only"]
+    - ["F4_reliability_feasible", "F1_equal_3"]
+    - ["F4_reliability_oracle_ub", "F0_es_only"]
+    - ["F5_covariance_feasible", "F0_es_only"]
+    - ["F5_covariance_feasible", "F1_equal_3"]
+    - ["F5_covariance_oracle_ub", "F0_es_only"]
+    - ["F5_covariance_bias_corr", "F0_es_only"]
+
+  outputs_dir: "experiments/mvp1_4_finite_sample/outputs"
+  plots_dir: "experiments/mvp1_4_finite_sample/outputs/plots"
+  reports_dir: "experiments/mvp1_4_finite_sample/reports"

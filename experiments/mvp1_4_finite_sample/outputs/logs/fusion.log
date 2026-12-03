@@ -1,0 +1,5 @@
+2026-12-03 23:01:20 | INFO | [FUSION DONE] scenario_a_mean across 10 seeds x 8 sample sizes
+2026-12-03 23:03:35 | INFO | [FUSION DONE] scenario_b_variance across 10 seeds x 8 sample sizes
+2026-12-03 23:05:49 | INFO | [FUSION DONE] scenario_c_correlation across 10 seeds x 8 sample sizes
+2026-12-03 23:08:02 | INFO | [FUSION DONE] scenario_d_tails across 10 seeds x 8 sample sizes
+2026-12-03 23:08:05 | INFO | [PHASE3 FUSION COMPLETE] summary_rows=576 | paired_tests=1600

@@ -1,0 +1,107 @@
+{
+  "timestamp_utc": "2026-12-03T06:52:48.498344+00:00",
+  "git": {
+    "branch": "main",
+    "head_commit": "84d7919430851ce6c607a32456736d1c92476ad0",
+    "status_short": "?? experiments/mvp1_4_finite_sample/",
+    "recent_log": [
+      "84d7919 feat(DCLF-MVP1.3): add structure-sensitive proper scoring and contextual metric learning study",
+      "7843849 Add DCLF-MVP1.2 Analytic Posterior Oracle validation and 10-seed re-evaluation",
+      "11e50d2 feat(DCLF-MVP1.1): add future conditional distribution structure identification experiment",
+      "f2bc849 feat(DCLF-MVP1): complete local future conditional distribution estimation experiment"
+    ],
+    "mvp1_3_commit": "84d7919430851ce6c607a32456736d1c92476ad0"
+  },
+  "data_dimensions_preserved": {
+    "history_length": 64,
+    "history_channels": 4,
+    "prediction_length": 32,
+    "prediction_channels": 4,
+    "latent_states": 5,
+    "splits": {
+      "metric_train": 1200,
+      "reference": 600,
+      "validation": 400,
+      "test": 600
+    },
+    "note": "MVP-1.4 Section 5.2 noted history_length=32, whereas Section 2 mandates preserving historical A/B/C/D parameters and MVP-1.2 Analytic Posterior Oracle. Exact historical history_length=64 (consistent with MVP-1.1, MVP-1.2, MVP-1.3) is strictly preserved."
+  },
+  "checkpoints": {
+    "mvp1_3_pt_count": 280,
+    "mvp1_1_npz_count": 80,
+    "expected_mvp1_3_pt": 280,
+    "expected_mvp1_1_npz": 80,
+    "all_present": true
+  },
+  "code_audit": {
+    "uses_fcdm_stratified_sampling": true,
+    "location": "experiments/mvp1_3_structure_scoring/scripts/run_metric_training.py:L176-L191",
+    "finding": "Confirmed: MVP-1.3 stratified shared training/validation pairs using the median of D_FCDM (tr_targets['fcdm'] / va_targets['fcdm']). Controlled 3-strategy ablation (M0_uniform, M1_es_stratified, M2_fcdm_stratified) is therefore REQUIRED per Section 4.1.",
+    "mvp1_3_matched_ess_tested": [
+      100,
+      300
+    ],
+    "mvp1_3_default_ess_range_C_D": "526.7 to 597.8 (far above previously tested Matched-ESS=100, 300)"
+  },
+  "baseline_check_scenario_b": {
+    "mse_metric_local_sw2": 0.3662693262611402,
+    "es_metric_local_sw2": 0.2675355112054594,
+    "es_metric_spearman": 0.5776755832469905
+  },
+  "sha256_count": 53,
+  "source_sha256": {
+    "experiments/mvp1_3_structure_scoring/config/experiment_config.yaml": "8c09777e49b8c24a480fad976f8128063b929dfd15fdb469ee971cc38006e859",
+    "experiments/mvp1_3_structure_scoring/config/metric_config.yaml": "050dd33d16df3c0cd9cce4598b22c93f855147d97f8cb85679e9c63acc87fe16",
+    "experiments/mvp1_3_structure_scoring/config/oracle_config.yaml": "46b3117b959686ca3b8cab33d9c70728bf06664d56963027b0b4cc9d5c8bff5a",
+    "experiments/mvp1_3_structure_scoring/config/score_config.yaml": "ff9aea07dd753e3eee1140c77e1f715e467e9e6fe43bd162d3ec97d0e2961d7f",
+    "experiments/mvp1_3_structure_scoring/outputs/logs/evaluation_manifest.json": "73d853759d26a59906f0bf14c6d8f0c1666a060bb046840fa348d563be172c6e",
+    "experiments/mvp1_3_structure_scoring/outputs/logs/provenance_audit.json": "1deb6da6b09e63b83f057c3f96af6c0a7b33a4eea6e40446c9d1b224dac40423",
+    "experiments/mvp1_3_structure_scoring/outputs/logs/training_manifest.json": "4643a67c98ab5c07d1a795b0271c149978705ae2b8272cc8465bef9df69aeb4f",
+    "experiments/mvp1_3_structure_scoring/outputs/statistics/metric_summary.csv": "4f3f1e7ea13f4f1e47a0d72a858887635bcec2e88e0d2c0a647722d949e88100",
+    "experiments/mvp1_3_structure_scoring/outputs/statistics/paired_tests.csv": "4500924c05e72e5fc1af4a1902ff8c01af30c32c6aa9281fbbbc7e16b36a4f46",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Final_Conclusion.md": "29e2cf24b8d594bfcd107260c0817772ea277017d0bc0c30b6301f1e905fed65",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Metric_Learning.md": "03842929fd481c24a0069fd51fe183e7b35f869060004176b501d0a86dd6148c",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Oracle_Diagnostics.md": "27754ce7631d30ed0b9cd1a4622f193a66fb98dd07531830346294c15bdc9533",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Provenance_Audit.md": "c0b8a46c098d619be3a3cd29b60e24d285fac91143cbdc7cb12fbd075458393f",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Score_Mathematics.md": "5fc821e8496d4e72ccbac4c5282f326a5e3f542a31daa3c597b937ddae5c37d7",
+    "experiments/mvp1_3_structure_scoring/reports/MVP1_3_Statistical_Analysis.md": "d0564169b5c4b7c5438a065e97d05a5e3f06d0139a0368dc6560ba30a44a1947",
+    "experiments/mvp1_3_structure_scoring/scripts/audit_previous_experiments.py": "73c2e877fc9e2b64ff35f56be88818faff7d21ac448e2b0c2e0ad8e0158ba58a",
+    "experiments/mvp1_3_structure_scoring/scripts/generate_report.py": "9ac390255598f11b6af2f3f1637549e91ea556ad42343cdb86a48bc6d5253a86",
+    "experiments/mvp1_3_structure_scoring/scripts/run_metric_evaluation.py": "3164f690af3396875c81facdbff22fb84d1678061947a0551bca2532c8b92cc7",
+    "experiments/mvp1_3_structure_scoring/scripts/run_metric_training.py": "8f3b538156539da184973236d33c3f10eb80e6d55f68355eaa9e77d07c1710ee",
+    "experiments/mvp1_3_structure_scoring/scripts/run_oracle_validation.py": "a2a7a4e28ecffae0341f312ddeffc5dba5165be168e7419fdfdf5999523c21f3",
+    "experiments/mvp1_3_structure_scoring/scripts/run_sample_efficiency.py": "cb3b031bbe3938d22d9b45f9b774450b2350b00b6779a1792c9c75eeadea4f8f",
+    "experiments/mvp1_3_structure_scoring/scripts/run_score_diagnostics.py": "0a51335c7c85c468d7f3f896a33c1f0da476dd55f9419dc856aa2e6d215d3b5a",
+    "experiments/mvp1_3_structure_scoring/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/distribution_evaluation.py": "43bc078c952d0bcddcab896cf4448c17a10ee8cccd5c881d1af21d0582764801",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/local_distribution.py": "48ce1903ff645bd75ecb9b2acf7069459ea423044caa787875a36c1a42861720",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/neighbor_evaluation.py": "32cb5c0868c83593f69ca0330cf5bf89cc8642e574a740ac9c016ea8f6e7231d",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/sample_efficiency.py": "ddd0a95a0fd24aeb42f378bcbb5df5a4dbd61df23f62efbffb3b41ce27f3e282",
+    "experiments/mvp1_3_structure_scoring/src/evaluation/statistical_tests.py": "3facd845193a8799548878ce5b4b080c3bbe386cdf6ed166ba80f4bc11cf07dd",
+    "experiments/mvp1_3_structure_scoring/src/metric/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/metric/distance_geometry_audit.py": "02f43d1403bc812ceb3000c1fa71151e6ecd6609ebe22917800b4f112c3d64ff",
+    "experiments/mvp1_3_structure_scoring/src/metric/metric_evaluation.py": "5fd3cc60d2945241d546c06d9be986041b3fad949a92b3491160de4de9d40b9c",
+    "experiments/mvp1_3_structure_scoring/src/metric/metric_model.py": "f234d3aa0a5f2165683dd3f8068f82bb1ece936e20721aecf3dcbc77bf726e41",
+    "experiments/mvp1_3_structure_scoring/src/metric/metric_training.py": "85d49e558fc3495f87115e4a481cadc877d06c3daacd3fec2761d8ae99351037",
+    "experiments/mvp1_3_structure_scoring/src/metric/pair_sampler.py": "8b2b74b33e48064e97eb9c85ebc06f414cd165367678335bb507c4dc2d128dd0",
+    "experiments/mvp1_3_structure_scoring/src/oracle/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/oracle/oracle_distribution.py": "d90a810d0b79915491a7f92b449caf9ae165bdbe3ed108d664207d95d631aa36",
+    "experiments/mvp1_3_structure_scoring/src/oracle/oracle_sliced_wasserstein.py": "27c36f724e60eb6360207212840697eb307e5e6acdc34fa698a98c4a9b63564e",
+    "experiments/mvp1_3_structure_scoring/src/oracle/posterior.py": "8d3acb0f3f1e8d8e84bc1ef52167ae540953529442b6f820152c952df04b00e2",
+    "experiments/mvp1_3_structure_scoring/src/oracle/posterior_cdf.py": "bd173fc97a4307934e175dc472a67807d63b08edc23a05f22f6f4d7b49d8b845",
+    "experiments/mvp1_3_structure_scoring/src/oracle/posterior_quantile.py": "eb1d827cfd2e347a0534dc7be5aa23f7d2197928911eac60561f98ce69a81149",
+    "experiments/mvp1_3_structure_scoring/src/scoring/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/scoring/energy_score.py": "d979c7a4ac48916a090c9db78ce2cb3ee0763737af225b1150ff05093e2e492d",
+    "experiments/mvp1_3_structure_scoring/src/scoring/quantile_score.py": "d20a293e9f78637ad0c76111dc520af50479505d0535600fc2734147af0efcb6",
+    "experiments/mvp1_3_structure_scoring/src/scoring/score_divergence.py": "65ad0649e984e37aa1128a88e759620471fb5be401fa469b738385448ecbafde",
+    "experiments/mvp1_3_structure_scoring/src/scoring/score_normalization.py": "b98184de4c330c838404bd3d3e486ba61fb52b90388f42c1731a9ed71317e4e3",
+    "experiments/mvp1_3_structure_scoring/src/scoring/tail_weighted_crps.py": "4e91b7dc3962baf449f0b84cc3e1617d53121719b18c80eb71f36dd009b37164",
+    "experiments/mvp1_3_structure_scoring/src/scoring/variogram_score.py": "2a7f6243bcf2216862f918f542fdabd153673f1104c458348facefe4ef1c2f74",
+    "experiments/mvp1_3_structure_scoring/src/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/mvp1_3_structure_scoring/src/utils/hashing.py": "3f2597bc454cbc1e3bb54dfbf4875c4e0a41106689ff4210ef3391f0e7824003",
+    "experiments/mvp1_3_structure_scoring/src/utils/plotting.py": "c3a9ed23725da3114643e575b8ba290617d012c9a3c82fa349bd15715e9c2dbc",
+    "experiments/mvp1_3_structure_scoring/src/utils/plotting_figures.py": "2b44657b4cc5db5b31bf4ec1e7e0176390487b7d4e8c84934786c10000a6688a",
+    "experiments/mvp1_3_structure_scoring/src/utils/reproducibility.py": "8a3f185b68713f1c97001863b2ad27ec08fb05091d477152ba8b4b1cf767b66a"
+  }
+}

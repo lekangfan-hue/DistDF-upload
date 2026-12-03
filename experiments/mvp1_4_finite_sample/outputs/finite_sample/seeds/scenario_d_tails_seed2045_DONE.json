@@ -1,0 +1,19 @@
+{
+  "scenario": "scenario_d_tails",
+  "seed": 2045,
+  "elapsed_sec": 125.65,
+  "oracle_numerical_errors": {
+    "es_max_qmc_se": 0.0006127780941673984,
+    "es_min_raw": 4.018376927206191e-06,
+    "vs_min_raw": 0.0,
+    "qs_max_cdf_err": 1.887379141862766e-15,
+    "qs_min_raw": 0.0,
+    "tw_max_cdf_err": 3.0531133177191805e-15,
+    "tw_min_raw": 0.0
+  },
+  "n_pairs_train": 200,
+  "n_pairs_val": 200,
+  "n_pairs_test_random": 300,
+  "n_pairs_test_stratified": 200,
+  "replicates_test": 100
+}

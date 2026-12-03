@@ -1,0 +1,11 @@
+2026-12-03 14:53:05 | INFO | Phase 0 Run | Device=cuda:0 | Scenarios=['scenario_d_tails'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+2026-12-03 15:02:44 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2036 | 577.3s
+2026-12-03 15:12:24 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2037 | 580.6s
+2026-12-03 15:22:02 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2038 | 577.3s
+2026-12-03 15:31:28 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2039 | 566.7s
+2026-12-03 15:41:03 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2040 | 574.7s
+2026-12-03 15:49:26 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2041 | 503.3s
+2026-12-03 15:57:32 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2042 | 485.5s
+2026-12-03 16:05:30 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2043 | 477.9s
+2026-12-03 16:12:58 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2044 | 448.3s
+2026-12-03 16:20:15 | INFO | [PHASE0 DONE] scenario_d_tails | seed=2045 | 437.1s

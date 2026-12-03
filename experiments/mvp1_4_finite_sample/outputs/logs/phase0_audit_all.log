@@ -1,0 +1,2 @@
+2026-12-03 14:52:48 | INFO | [PROVENANCE] commit=84d7919430 | clean=False | ckpts=280/280 + 80/80 | FCDM_strat=True | 53 hashes saved
+2026-12-03 16:20:17 | INFO | [PHASE0 REPORT WRITTEN] sig_ps=0/160 | max_sw2_shift=0.00428 | max_ess_err=4.5475e-13

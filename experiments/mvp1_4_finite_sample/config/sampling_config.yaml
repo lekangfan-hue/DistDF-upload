@@ -1,0 +1,45 @@
+# DCLF-MVP-1.4 Phase 1 Posterior Sampling & Nested Replicate Configuration
+sampling:
+  scenarios:
+    - "scenario_a_mean"
+    - "scenario_b_variance"
+    - "scenario_c_correlation"
+    - "scenario_d_tails"
+  auxiliary_scenarios:
+    - "scenario_e_corr_tails"
+  seeds: [2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+
+  # Nested sample sizes: Y_i^(n) = {Y_i^(1), ..., Y_i^(n)} from a single n_max=256 draw per replicate
+  sample_sizes: [1, 2, 4, 8, 16, 32, 64, 128, 256]
+  n_max: 256
+
+  # Independent Monte Carlo replicates per context pair
+  # Main study uses 100 replicates for all n <= 64 and 100 (or 50 if reduced) for n in {128, 256};
+  # GPU float64 vectorization allows R=100 across ALL n in {1..256} for Test & R=50 for Train/Cal.
+  replicates_test: 100
+  replicates_train: 50
+  replicates_val: 50
+  replicates_aux_stratified: 100
+  replicates_independent_rng: 50
+  independent_rng_sample_sizes: [16, 64, 256]
+
+  # Strict context-ID disjoint split pairs (zero context overlap between train/val/test)
+  # Vertex-disjoint pairing within each split guarantees independent pairs within each replicate:
+  #   train: 200 pairs (400 unique contexts from 1200 metric_train)
+  #   val:   200 pairs (400 unique contexts from 400 validation)
+  #   test:  300 pairs (600 unique contexts from 600 test)
+  #   test_stratified (auxiliary evaluation only): 200 pairs stratified by Oracle SW2 quintiles
+  n_pairs_train: 200
+  n_pairs_val: 200
+  n_pairs_test_random: 300
+  n_pairs_test_stratified: 200
+  stratified_quantiles: 5
+
+  # Base RNG seeds (strictly separated per split, scenario, seed, stream)
+  pair_seed_offset: 14000
+  sample_seed_offset: 24000
+  indep_stream_seed_offset: 34000
+
+  # Analytic Oracle SW2 grid for pair-level ground-truth distribution distance
+  oracle_sw2_M: 256
+  oracle_sw2_L: 1024

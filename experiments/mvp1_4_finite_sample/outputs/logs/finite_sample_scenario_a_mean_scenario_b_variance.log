@@ -1,0 +1,21 @@
+2026-12-03 21:49:42 | INFO | Phase 1 Run | Device=cuda:0 | Scenarios=['scenario_a_mean', 'scenario_b_variance'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+2026-12-03 21:49:43 | INFO | [SKIP] scenario_a_mean | seed=2036 already completed
+2026-12-03 21:53:53 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2037 | 249.9s | max_qmc_se=7.23e-05
+2026-12-03 21:57:43 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2038 | 230.5s | max_qmc_se=7.23e-05
+2026-12-03 22:01:25 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2039 | 222.0s | max_qmc_se=7.23e-05
+2026-12-03 22:05:09 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2040 | 223.5s | max_qmc_se=7.23e-05
+2026-12-03 22:08:57 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2041 | 228.0s | max_qmc_se=7.23e-05
+2026-12-03 22:12:48 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2042 | 231.0s | max_qmc_se=7.23e-05
+2026-12-03 22:16:40 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2043 | 232.0s | max_qmc_se=7.23e-05
+2026-12-03 22:20:25 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2044 | 225.1s | max_qmc_se=7.23e-05
+2026-12-03 22:24:01 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2045 | 216.2s | max_qmc_se=7.23e-05
+2026-12-03 22:26:38 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2036 | 156.9s | max_qmc_se=1.29e-04
+2026-12-03 22:28:31 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2037 | 113.0s | max_qmc_se=1.29e-04
+2026-12-03 22:31:00 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2038 | 148.6s | max_qmc_se=1.29e-04
+2026-12-03 22:33:47 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2039 | 166.7s | max_qmc_se=1.29e-04
+2026-12-03 22:35:49 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2040 | 122.6s | max_qmc_se=1.29e-04
+2026-12-03 22:38:05 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2041 | 135.1s | max_qmc_se=1.29e-04
+2026-12-03 22:41:05 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2042 | 180.2s | max_qmc_se=1.29e-04
+2026-12-03 22:43:21 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2043 | 136.2s | max_qmc_se=1.29e-04
+2026-12-03 22:45:22 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2044 | 120.9s | max_qmc_se=1.29e-04
+2026-12-03 22:48:00 | INFO | [PHASE1 DONE] scenario_b_variance | seed=2045 | 158.7s | max_qmc_se=1.29e-04

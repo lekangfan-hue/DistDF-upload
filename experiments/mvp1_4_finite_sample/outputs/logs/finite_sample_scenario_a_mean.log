@@ -1,0 +1,3 @@
+2026-12-03 21:41:48 | INFO | Phase 1 Run | Device=cuda:0 | Scenarios=['scenario_a_mean'] | Seeds=[2036]
+2026-12-03 21:46:59 | INFO | Phase 1 Run | Device=cuda:0 | Scenarios=['scenario_a_mean'] | Seeds=[2036]
+2026-12-03 21:49:09 | INFO | [PHASE1 DONE] scenario_a_mean | seed=2036 | 129.4s | max_qmc_se=7.23e-05

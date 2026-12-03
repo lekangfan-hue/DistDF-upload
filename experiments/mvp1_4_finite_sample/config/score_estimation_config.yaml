@@ -1,0 +1,51 @@
+# DCLF-MVP-1.4 Phase 2 Finite-Sample Score Estimators Configuration
+score_estimation:
+  dtype: "float64"
+  negative_numerical_tol: 1.0e-11
+  rrmse_eps: 1.0e-8
+  zero_oracle_threshold: 1.0e-8
+
+  energy_score:
+    beta: 1.0
+    unbiased_min_n: 2
+    n1_fallback: "v_statistic_biased"
+    compute_v_stat_auxiliary: true
+    batch_pairs: 100
+
+  variogram_score:
+    p: 1.0
+    temporal_lags: [1, 2, 4, 8, 16]
+    normalize_per_lag: true
+    include_cross_variable_aux: true
+    cross_variable_aux_weight: 0.25
+    unbiased_min_n: 2
+    n1_fallback: "v_statistic_biased"
+    report_per_lag: true
+
+  quantile_score:
+    # Primary QS levels per Section 6.3
+    primary_levels: [0.05, 0.10, 0.50, 0.90, 0.95]
+    # Auxiliary extreme levels (only reliable when fitting fold >= 200 samples)
+    extreme_levels: [0.01, 0.99]
+    extreme_min_fit_samples: 200
+    cross_fitting:
+      # Power-of-two fold schedule matching n in {2,4,8,16,32,64,128,256}:
+      #   n=2,4 -> K=2; n=8 -> K=4; n>=16 -> K=8 (at n=256, n_fit=224 >= 200!)
+      folds_by_n:
+        "2": 2
+        "4": 2
+        "8": 4
+        "16": 8
+        "32": 8
+        "64": 8
+        "128": 8
+        "256": 8
+      n1_fallback: "naive_plugin_n1_biased"
+
+  tail_crps:
+    kappa_primary: 4.0
+    kappa_auxiliary: [1.0, 2.0, 8.0]
+    tail_threshold: 0.10
+    quadrature_nodes_per_interval: 32
+    # Uses exact same K-fold cross-fitting schedule as QS
+    cross_fitting_same_as_qs: true

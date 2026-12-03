@@ -1,0 +1,12 @@
+2026-12-03 14:53:05 | INFO | Phase 0 Run | Device=cuda:0 | Scenarios=['scenario_a_mean'] | Seeds=[2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+2026-12-03 15:00:28 | INFO | [M2 REPRO SPOT-CHECK] scenario_a_mean seed=2036 es_metric | orig=0.330161 repro=0.330192 diff=3.08e-05
+2026-12-03 15:00:49 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2036 | 462.8s
+2026-12-03 15:08:06 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2037 | 437.4s
+2026-12-03 15:15:38 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2038 | 451.4s
+2026-12-03 15:22:56 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2039 | 437.8s
+2026-12-03 15:30:12 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2040 | 435.9s
+2026-12-03 15:38:02 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2041 | 470.8s
+2026-12-03 15:44:54 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2042 | 411.5s
+2026-12-03 15:51:11 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2043 | 377.2s
+2026-12-03 15:56:29 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2044 | 317.9s
+2026-12-03 16:01:53 | INFO | [PHASE0 DONE] scenario_a_mean | seed=2045 | 323.6s
