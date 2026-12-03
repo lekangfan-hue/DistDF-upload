@@ -1,0 +1,6 @@
+2026-12-04 00:03:36 | INFO | ========================================================================
+2026-12-04 00:03:36 | INFO | DCLF-MVP-1.5 PILOT | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_a_mean'] | Seeds=[2046, 2047, 2048]
+2026-12-04 00:03:36 | INFO | ========================================================================
+2026-12-04 00:07:43 | INFO | [DONE] scenario_a_mean | seed=2046 | 246.3s (eval=217.0s) | fail=0 | SW2@100: Cat=0.8492 ES=0.6799 VS=0.7873 ES+VS=0.6645 Orc=0.3238
+2026-12-04 00:11:29 | INFO | [DONE] scenario_a_mean | seed=2047 | 226.2s (eval=192.4s) | fail=0 | SW2@100: Cat=0.8589 ES=0.6990 VS=0.8064 ES+VS=0.6936 Orc=0.3399
+2026-12-04 00:14:41 | INFO | [DONE] scenario_a_mean | seed=2048 | 191.6s (eval=154.5s) | fail=0 | SW2@100: Cat=0.8439 ES=0.7050 VS=0.7999 ES+VS=0.6909 Orc=0.3207

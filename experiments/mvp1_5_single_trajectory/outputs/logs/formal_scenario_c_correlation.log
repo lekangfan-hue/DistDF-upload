@@ -1,0 +1,13 @@
+2026-12-04 00:23:53 | INFO | ========================================================================
+2026-12-04 00:23:53 | INFO | DCLF-MVP-1.5 FORMAL | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_c_correlation'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 00:23:53 | INFO | ========================================================================
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_c_correlation | seed=2046 already completed
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_c_correlation | seed=2047 already completed
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_c_correlation | seed=2048 already completed
+2026-12-04 00:27:55 | INFO | [DONE] scenario_c_correlation | seed=2049 | 242.2s (eval=183.8s) | fail=0 | SW2@100: Cat=0.1691 ES=0.1694 VS=0.1695 ES+VS=0.1688 Orc=0.1678
+2026-12-04 00:31:27 | INFO | [DONE] scenario_c_correlation | seed=2050 | 211.4s (eval=194.4s) | fail=0 | SW2@100: Cat=0.1657 ES=0.1707 VS=0.1698 ES+VS=0.1691 Orc=0.1698
+2026-12-04 00:35:53 | INFO | [DONE] scenario_c_correlation | seed=2051 | 265.8s (eval=201.9s) | fail=0 | SW2@100: Cat=0.1685 ES=0.1688 VS=0.1692 ES+VS=0.1686 Orc=0.1692
+2026-12-04 00:39:13 | INFO | [DONE] scenario_c_correlation | seed=2052 | 200.7s (eval=181.0s) | fail=0 | SW2@100: Cat=0.1682 ES=0.1699 VS=0.1704 ES+VS=0.1701 Orc=0.1694
+2026-12-04 00:42:34 | INFO | [DONE] scenario_c_correlation | seed=2053 | 200.5s (eval=176.2s) | fail=1 | SW2@100: Cat=0.1691 ES=0.1700 VS=0.1693 ES+VS=0.1690 Orc=0.1709
+2026-12-04 00:45:51 | INFO | [DONE] scenario_c_correlation | seed=2054 | 197.0s (eval=181.9s) | fail=0 | SW2@100: Cat=0.1662 ES=0.1698 VS=0.1706 ES+VS=0.1695 Orc=0.1685
+2026-12-04 00:49:52 | INFO | [DONE] scenario_c_correlation | seed=2055 | 241.6s (eval=174.5s) | fail=0 | SW2@100: Cat=0.1657 ES=0.1695 VS=0.1694 ES+VS=0.1683 Orc=0.1681

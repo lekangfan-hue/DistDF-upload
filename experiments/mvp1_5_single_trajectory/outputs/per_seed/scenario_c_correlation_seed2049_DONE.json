@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-03T16:27:55.793550+00:00",
+  "scenario": "scenario_c_correlation",
+  "seed": 2049,
+  "total_sec": 242.16,
+  "eval_sec": 183.79,
+  "train_scales": {
+    "s_es": 7.942194431375773,
+    "s_vs": 0.6848032893446232,
+    "train_unif_es_mean": 7.985030377197159,
+    "train_unif_vs_mean": 0.698509201556702
+  },
+  "n_failed_models": 0,
+  "sw2_neff100": {
+    "M2_concat": 0.16908083644154503,
+    "M3_es": 0.16936711808498614,
+    "M4_vs": 0.1694746724490939,
+    "M5_es_vs": 0.16879045562455117,
+    "M6_oracle": 0.1677943878291396
+  }
+}

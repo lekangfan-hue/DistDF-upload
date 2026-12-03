@@ -1,0 +1,101 @@
+{
+  "decision": "CONDITIONAL GO",
+  "rationale": "Single-trajectory ES+VS demonstrates structure-specific benefit in Scenario C or under restricted regimes, but does not simultaneously satisfy all 6 pre-registered global criteria; narrow scope required.",
+  "H1": {
+    "passed": true,
+    "sig_holm": true,
+    "wins_over_10": 9,
+    "sw2_diff": -0.000647273282752156,
+    "sw2_improvement_pct": 0.3812747278758129,
+    "sw2_p_exact": 0.005859375,
+    "sw2_p_holm": 0.0234375,
+    "spearman_diff": 0.21336869717230691,
+    "recall30_diff": 0.024438888888888906
+  },
+  "H2": {
+    "passed": false,
+    "all_point_within_2pct": true,
+    "all_ci95_within_2pct": false,
+    "per_scenario": {
+      "scenario_a_mean": {
+        "rel_diff_pct": -1.2773642719383835,
+        "hier_rel_ci95_high_pct": -0.39052729346134973,
+        "point_within_2pct": true,
+        "ci95_within_2pct": true,
+        "p_holm": 0.046875
+      },
+      "scenario_b_variance": {
+        "rel_diff_pct": -0.17384712467174127,
+        "hier_rel_ci95_high_pct": 0.9197741493834575,
+        "point_within_2pct": true,
+        "ci95_within_2pct": true,
+        "p_holm": 1.0
+      },
+      "scenario_d_tails": {
+        "rel_diff_pct": -0.7552928827166093,
+        "hier_rel_ci95_high_pct": 2.513741008232179,
+        "point_within_2pct": true,
+        "ci95_within_2pct": false,
+        "p_holm": 1.0
+      }
+    }
+  },
+  "H3": {
+    "passed": true,
+    "c_neff300_sw2_diff": -0.0012576918103676046,
+    "c_neff300_p_holm": 0.0078125,
+    "c_natural_sw2_diff": 0.005376590756265308,
+    "neff300_per_scenario": {
+      "scenario_a_mean": {
+        "rel_diff_pct": 0.12687673799088206,
+        "p_holm": 0.78125,
+        "significant_reversal": false
+      },
+      "scenario_b_variance": {
+        "rel_diff_pct": -1.338336238032809,
+        "p_holm": 0.041015625,
+        "significant_reversal": false
+      },
+      "scenario_c_correlation": {
+        "rel_diff_pct": -1.1731471470695531,
+        "p_holm": 0.0078125,
+        "significant_reversal": false
+      },
+      "scenario_d_tails": {
+        "rel_diff_pct": -3.4391256009923,
+        "p_holm": 0.78125,
+        "significant_reversal": false
+      }
+    }
+  },
+  "H4": {
+    "passed": true,
+    "banks_improved": 3,
+    "total_banks": 3,
+    "per_bank": {
+      "bank_0": {
+        "m5_sw2": 0.16835789004675017,
+        "m3_sw2": 0.17006924663865441,
+        "diff": -0.001711356591904245,
+        "improved": true
+      },
+      "bank_1": {
+        "m5_sw2": 0.16896452191757075,
+        "m3_sw2": 0.16916033186028645,
+        "diff": -0.0001958099427157023,
+        "improved": true
+      },
+      "bank_2": {
+        "m5_sw2": 0.17003253146226244,
+        "m3_sw2": 0.17006718477589894,
+        "diff": -3.465331363650126e-05,
+        "improved": true
+      }
+    }
+  },
+  "phase": "formal",
+  "n_seeds": 10,
+  "timestamp_utc": "2026-12-03T16:52:56.475991+00:00",
+  "n_failed_training_runs": 13,
+  "total_training_runs": 240
+}

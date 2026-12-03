@@ -1,0 +1,6 @@
+2026-12-04 00:03:36 | INFO | ========================================================================
+2026-12-04 00:03:36 | INFO | DCLF-MVP-1.5 PILOT | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_c_correlation'] | Seeds=[2046, 2047, 2048]
+2026-12-04 00:03:36 | INFO | ========================================================================
+2026-12-04 00:07:38 | INFO | [DONE] scenario_c_correlation | seed=2046 | 240.9s (eval=215.6s) | fail=0 | SW2@100: Cat=0.1684 ES=0.1684 VS=0.1680 ES+VS=0.1676 Orc=0.1694
+2026-12-04 00:11:05 | INFO | [DONE] scenario_c_correlation | seed=2047 | 207.7s (eval=187.5s) | fail=0 | SW2@100: Cat=0.1674 ES=0.1708 VS=0.1702 ES+VS=0.1702 Orc=0.1692
+2026-12-04 00:14:03 | INFO | [DONE] scenario_c_correlation | seed=2048 | 177.3s (eval=158.7s) | fail=0 | SW2@100: Cat=0.1685 ES=0.1704 VS=0.1697 ES+VS=0.1700 Orc=0.1702

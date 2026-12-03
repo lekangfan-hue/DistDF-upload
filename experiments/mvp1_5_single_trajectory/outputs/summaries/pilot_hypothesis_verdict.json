@@ -1,0 +1,101 @@
+{
+  "decision": "NO-GO",
+  "rationale": "Under single-trajectory zero-Oracle supervision at Matched-N_eff=100, ES+VS did not achieve the pre-registered statistically significant Local SW2 gain in Scenario C; local conditional distribution estimation / single-trajectory supervision mechanism must be reconsidered before MVP-2.",
+  "H1": {
+    "passed": false,
+    "sig_holm": false,
+    "wins_over_10": 3,
+    "sw2_diff": -0.0005808991194838261,
+    "sw2_improvement_pct": 0.34198481550168974,
+    "sw2_p_exact": 0.25,
+    "sw2_p_holm": 1.0,
+    "spearman_diff": 0.22238297678398897,
+    "recall30_diff": 0.02470370370370371
+  },
+  "H2": {
+    "passed": true,
+    "all_point_within_2pct": true,
+    "all_ci95_within_2pct": true,
+    "per_scenario": {
+      "scenario_a_mean": {
+        "rel_diff_pct": -1.6733341424876629,
+        "hier_rel_ci95_high_pct": -0.6511221778378637,
+        "point_within_2pct": true,
+        "ci95_within_2pct": true,
+        "p_holm": 1.0
+      },
+      "scenario_b_variance": {
+        "rel_diff_pct": -0.8162267575851525,
+        "hier_rel_ci95_high_pct": 0.6184754106470647,
+        "point_within_2pct": true,
+        "ci95_within_2pct": true,
+        "p_holm": 1.0
+      },
+      "scenario_d_tails": {
+        "rel_diff_pct": -5.45410962149674,
+        "hier_rel_ci95_high_pct": 1.506207842901163,
+        "point_within_2pct": true,
+        "ci95_within_2pct": true,
+        "p_holm": 1.0
+      }
+    }
+  },
+  "H3": {
+    "passed": false,
+    "c_neff300_sw2_diff": -0.00129082668509659,
+    "c_neff300_p_holm": 1.0,
+    "c_natural_sw2_diff": 0.007556767259350926,
+    "neff300_per_scenario": {
+      "scenario_a_mean": {
+        "rel_diff_pct": 0.062424001827037015,
+        "p_holm": 1.0,
+        "significant_reversal": false
+      },
+      "scenario_b_variance": {
+        "rel_diff_pct": -1.6181158290503561,
+        "p_holm": 1.0,
+        "significant_reversal": false
+      },
+      "scenario_c_correlation": {
+        "rel_diff_pct": -1.2028076262522902,
+        "p_holm": 1.0,
+        "significant_reversal": false
+      },
+      "scenario_d_tails": {
+        "rel_diff_pct": -8.869855350322556,
+        "p_holm": 1.0,
+        "significant_reversal": false
+      }
+    }
+  },
+  "H4": {
+    "passed": false,
+    "banks_improved": 2,
+    "total_banks": 3,
+    "per_bank": {
+      "bank_0": {
+        "m5_sw2": 0.16788003407176344,
+        "m3_sw2": 0.17008406368872112,
+        "diff": -0.0022040296169576756,
+        "improved": true
+      },
+      "bank_1": {
+        "m5_sw2": 0.16978029814718287,
+        "m3_sw2": 0.1693163965654081,
+        "diff": 0.0004639015817747838,
+        "improved": false
+      },
+      "bank_2": {
+        "m5_sw2": 0.170180226595819,
+        "m3_sw2": 0.17018279591908758,
+        "diff": -2.5693232685863876e-06,
+        "improved": true
+      }
+    }
+  },
+  "phase": "pilot",
+  "n_seeds": 3,
+  "timestamp_utc": "2026-12-03T16:15:24.706756+00:00",
+  "n_failed_training_runs": 6,
+  "total_training_runs": 72
+}

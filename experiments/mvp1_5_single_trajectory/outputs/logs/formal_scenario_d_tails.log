@@ -1,0 +1,13 @@
+2026-12-04 00:23:53 | INFO | ========================================================================
+2026-12-04 00:23:53 | INFO | DCLF-MVP-1.5 FORMAL | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 00:23:53 | INFO | ========================================================================
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_d_tails | seed=2046 already completed
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_d_tails | seed=2047 already completed
+2026-12-04 00:23:53 | INFO | [SKIP] scenario_d_tails | seed=2048 already completed
+2026-12-04 00:28:16 | INFO | [DONE] scenario_d_tails | seed=2049 | 262.9s (eval=189.7s) | fail=3 | SW2@100: Cat=0.2577 ES=0.2505 VS=0.2643 ES+VS=0.2517 Orc=0.2463
+2026-12-04 00:32:31 | INFO | [DONE] scenario_d_tails | seed=2050 | 255.0s (eval=167.8s) | fail=0 | SW2@100: Cat=0.3056 ES=0.2592 VS=0.2642 ES+VS=0.2647 Orc=0.2602
+2026-12-04 00:37:06 | INFO | [DONE] scenario_d_tails | seed=2051 | 274.8s (eval=179.0s) | fail=1 | SW2@100: Cat=0.2323 ES=0.2452 VS=0.2434 ES+VS=0.2452 Orc=0.2458
+2026-12-04 00:40:43 | INFO | [DONE] scenario_d_tails | seed=2052 | 217.6s (eval=199.8s) | fail=2 | SW2@100: Cat=0.2630 ES=0.2523 VS=0.2681 ES+VS=0.2658 Orc=0.2466
+2026-12-04 00:44:25 | INFO | [DONE] scenario_d_tails | seed=2053 | 221.7s (eval=205.5s) | fail=0 | SW2@100: Cat=0.3088 ES=0.3114 VS=0.3149 ES+VS=0.3169 Orc=0.2727
+2026-12-04 00:47:16 | INFO | [DONE] scenario_d_tails | seed=2054 | 171.1s (eval=147.6s) | fail=0 | SW2@100: Cat=0.3305 ES=0.2833 VS=0.2757 ES+VS=0.2777 Orc=0.2832
+2026-12-04 00:50:37 | INFO | [DONE] scenario_d_tails | seed=2055 | 200.4s (eval=163.2s) | fail=0 | SW2@100: Cat=0.2483 ES=0.2501 VS=0.2514 ES+VS=0.2554 Orc=0.2492

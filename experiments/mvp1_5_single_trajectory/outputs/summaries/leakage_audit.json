@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-12-03T16:02:40.172139+00:00",
+  "overall_passed": true,
+  "static_code_audit": {
+    "passed": true,
+    "trainer_file": "/home/xyl001/zjy_work/DistDF/experiments/mvp1_5_single_trajectory/src/trainer.py",
+    "training_view_fields": [
+      "X_train",
+      "Y_train",
+      "X_train_ref",
+      "Y_train_ref",
+      "X_val",
+      "Y_val",
+      "X_val_ref",
+      "Y_val_ref",
+      "H",
+      "C_Y"
+    ],
+    "trainer_signature_params": [
+      "method_name",
+      "train_view",
+      "cfg",
+      "seed",
+      "device",
+      "epochs_override",
+      "patience_override",
+      "fixed_train_scales"
+    ],
+    "calibration_tau_params": [
+      "cal_dist_matrix",
+      "cal_tensors",
+      "s_es",
+      "s_vs",
+      "tau_candidates",
+      "cal_query_eids",
+      "cal_ref_eids",
+      "dist_eps",
+      "score_eps"
+    ],
+    "violations": []
+  },
+  "dataset_integrity_audit": {
+    "passed": true,
+    "n_splits_checked": 10,
+    "total_unique_episodes": 6200,
+    "overlaps": [],
+    "shape_issues": [],
+    "bank_duplicate_issues": []
+  }
+}

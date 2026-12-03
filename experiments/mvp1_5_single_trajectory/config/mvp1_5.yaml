@@ -1,0 +1,138 @@
+# DCLF-MVP-1.5 Master Configuration: Single-Trajectory Local Conditional Distribution Learning
+experiment:
+  name: "DCLF_MVP1_5"
+  branch: "mvp1-5-single-trajectory"
+  base_commit: "d99c5ec6d0f77869d3d72bb64d3bf57bc17766c8"
+  mvp1_1_config: "experiments/mvp1_1/config/mvp1_1.yaml"
+  output_dir: "experiments/mvp1_5_single_trajectory/outputs"
+  reports_dir: "experiments/mvp1_5_single_trajectory/reports"
+
+  scenarios:
+    - "scenario_a_mean"
+    - "scenario_b_variance"
+    - "scenario_c_correlation"
+    - "scenario_d_tails"
+
+  pilot_seeds: [2046, 2047, 2048]
+  seeds: [2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+
+data:
+  history_length: 64
+  history_channels: 4
+  prediction_length: 32
+  prediction_channels: 4
+  n_states: 5
+  balanced_states: true
+  single_future_per_context: true
+
+  splits:
+    train_query: 1200
+    train_ref: 600
+    val_query: 400
+    val_ref: 600
+    cal_query: 400
+    cal_ref: 600
+    test_query: 600
+    test_ref_banks: 3
+    test_ref_size: 600
+
+oracle:
+  dtype: "float64"
+  projections: 256
+  quantiles: 1024
+  projection_seed: 20261201
+  cdf_tolerance: 1.0e-7
+  bisection_iterations: 40
+  chunk_size: 128
+  convergence_audit:
+    M_grid: [128, 256, 512]
+    L_grid: [512, 1024, 2048]
+    ref_M: 512
+    ref_L: 2048
+    audit_n_query: 64
+    audit_n_ref: 128
+    audit_seed: 2046
+
+scoring:
+  eps: 1.0e-8
+  es_beta: 1.0
+  vs_p: 1.0
+  temporal_lags: [1, 2, 4, 8, 16]
+  normalize_per_lag: true
+  cross_variable_aux_weight: 0.25
+  primary_alpha: 0.50
+  alpha_ablation: [0.25, 0.50, 0.75]
+
+model:
+  use_stft_features: true
+  input_dim: 368
+  hidden_dim: 128
+  embedding_dim: 32
+  dropout: 0.0
+  train_tau: 0.2
+  dist_norm_eps: 1.0e-8
+
+training:
+  optimizer: "AdamW"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  epochs: 200
+  patience: 30
+  grad_clip_norm: 5.0
+  precision: "float32_model_float64_score"
+
+methods:
+  primary:
+    - "M0_euclidean"
+    - "M1_stft"
+    - "M2_concat_euclidean"
+    - "M3_es_only"
+    - "M4_vs_only"
+    - "M5_es_vs"
+    - "M6_posterior_oracle"
+    - "M7_uniform"
+  ablation:
+    - "A1_es_vs_alpha025"
+    - "A2_es_vs_alpha075"
+    - "A3_es_vs_crossvar"
+
+evaluation:
+  matched_neff: [100, 300]
+  neff_tolerance: 0.5
+  reference_sizes: [150, 300, 600]
+  matched_neff_ratios: [0.1666666667, 0.5]
+  tau_candidates: [0.05, 0.1, 0.2, 0.4, 0.8, 1.6]
+  top_k: [10, 30, 50]
+  entropy_quantiles: 3
+
+statistics:
+  confidence_level: 0.95
+  hierarchical_bootstrap_resamples: 2000
+  bootstrap_seed: 20261501
+  non_inferiority_rel_margin: 0.02
+  min_seed_wins_h1: 8
+  core_comparisons:
+    - ["M5_es_vs", "M3_es_only"]
+    - ["M5_es_vs", "M4_vs_only"]
+    - ["M5_es_vs", "M2_concat_euclidean"]
+    - ["M3_es_only", "M2_concat_euclidean"]
+
+smoke:
+  seed: 2046
+  splits:
+    train_query: 120
+    train_ref: 80
+    val_query: 60
+    val_ref: 80
+    cal_query: 60
+    cal_ref: 80
+    test_query: 60
+    test_ref_banks: 2
+    test_ref_size: 80
+  epochs: 8
+  patience: 5
+  oracle_M: 64
+  oracle_L: 256
+  matched_neff: [15, 40]
+  reference_sizes: [40, 80]

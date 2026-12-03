@@ -1,0 +1,13 @@
+2026-12-03 23:59:12 | INFO | [LEAKAGE AUDIT PASSED=True] checked 10 splits, 6200 unique episodes in 0.1s
+2026-12-03 23:59:51 | INFO | [ORACLE AUDIT] scenario_a_mean | M=256,L=1024: sw2_rel=0.0516 | q_rel=2.7674e-03 | Sp=0.99841 | J@30=0.9649 | max_cdf=1.65e-12
+2026-12-04 00:00:08 | INFO | [ORACLE AUDIT] scenario_b_variance | M=256,L=1024: sw2_rel=0.0070 | q_rel=6.5352e-03 | Sp=0.99999 | J@30=1.0000 | max_cdf=3.20e-13
+2026-12-04 00:00:48 | INFO | [ORACLE AUDIT] scenario_c_correlation | M=256,L=1024: sw2_rel=0.0257 | q_rel=3.7811e-03 | Sp=0.99857 | J@30=0.9612 | max_cdf=5.70e-14
+2026-12-04 00:01:24 | INFO | [ORACLE AUDIT] scenario_d_tails | M=256,L=1024: sw2_rel=0.0606 | q_rel=2.7068e-02 | Sp=0.99783 | J@30=0.9485 | max_cdf=4.63e-14
+2026-12-04 00:01:24 | INFO | [ORACLE AUDIT DONE] 131.9s | saved 28 rows
+2026-12-04 00:02:03 | INFO | [LEAKAGE AUDIT PASSED=True] checked 10 splits, 6200 unique episodes in 0.1s
+2026-12-04 00:02:40 | INFO | [LEAKAGE AUDIT PASSED=True] checked 10 splits, 6200 unique episodes in 0.1s
+2026-12-04 00:02:43 | INFO | [SMOKE DONE] scenario_a_mean | rows=104 | max_neff_err=3.507e-10
+2026-12-04 00:02:46 | INFO | [SMOKE DONE] scenario_b_variance | rows=104 | max_neff_err=3.507e-10
+2026-12-04 00:02:48 | INFO | [SMOKE DONE] scenario_c_correlation | rows=104 | max_neff_err=3.507e-10
+2026-12-04 00:02:52 | INFO | [SMOKE DONE] scenario_d_tails | rows=104 | max_neff_err=3.507e-10
+2026-12-04 00:02:52 | INFO | [PHASE 0 SMOKE PASSED] 11.8s | total_rows=416 | max_neff_err=3.507e-10
