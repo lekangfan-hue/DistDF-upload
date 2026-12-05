@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-04T09:04:06.100152+00:00",
+  "phase": "formal",
+  "scenario": "scenario_d_tails",
+  "seed": 2046,
+  "elapsed_sec": 363.55,
+  "checkpoint_sources": {
+    "M3_es_only": "repaired_mvp1_5r",
+    "M4_vs_only": "original_mvp1_5",
+    "M5_es_vs": "original_mvp1_5",
+    "A1_es_vs_alpha025": "original_mvp1_5",
+    "A2_es_vs_alpha075": "original_mvp1_5",
+    "A3_es_vs_crossvar": "original_mvp1_5"
+  },
+  "quick_sw2": {
+    "m100": {
+      "M3": 0.24446,
+      "M5": 0.24486,
+      "diff": 0.0004
+    },
+    "nat": {
+      "M3": 0.16364,
+      "M5": 0.16396,
+      "diff": 0.00031
+    },
+    "g75": {
+      "M3": 0.17204,
+      "M5": 0.17195,
+      "diff": -9e-05
+    }
+  }
+}
