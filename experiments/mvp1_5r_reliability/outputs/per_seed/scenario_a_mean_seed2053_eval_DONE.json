@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-04T08:59:46.237799+00:00",
+  "phase": "formal",
+  "scenario": "scenario_a_mean",
+  "seed": 2053,
+  "elapsed_sec": 229.25,
+  "checkpoint_sources": {
+    "M3_es_only": "original_mvp1_5",
+    "M4_vs_only": "original_mvp1_5",
+    "M5_es_vs": "original_mvp1_5",
+    "A1_es_vs_alpha025": "original_mvp1_5",
+    "A2_es_vs_alpha075": "original_mvp1_5",
+    "A3_es_vs_crossvar": "original_mvp1_5"
+  },
+  "quick_sw2": {
+    "m100": {
+      "M3": 0.70703,
+      "M5": 0.7195,
+      "diff": 0.01247
+    },
+    "nat": {
+      "M3": 0.70922,
+      "M5": 0.72509,
+      "diff": 0.01586
+    },
+    "g75": {
+      "M3": 0.81233,
+      "M5": 0.81857,
+      "diff": 0.00624
+    }
+  }
+}
