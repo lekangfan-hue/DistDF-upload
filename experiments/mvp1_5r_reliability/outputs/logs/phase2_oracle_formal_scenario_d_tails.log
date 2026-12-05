@@ -1,0 +1,8 @@
+2026-12-04 15:42:53 | INFO | ========================================================================
+2026-12-04 15:42:53 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_d_tails'] | Seeds=[2055, 2054, 2053, 2052, 2051]
+2026-12-04 15:42:53 | INFO | ========================================================================
+2026-12-04 15:50:40 | INFO | [DONE 2B] scenario_d_tails s=2055 | 466.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.004608, 'high': 0.004618, 'higher': 0.004442}
+2026-12-04 15:58:29 | INFO | [DONE 2B] scenario_d_tails s=2054 | 469.4s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.006116, 'high': -0.007051, 'higher': -0.006768}
+2026-12-04 16:05:19 | INFO | [DONE 2B] scenario_d_tails s=2053 | 410.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.005691, 'high': 0.005652, 'higher': 0.006049}
+2026-12-04 16:12:07 | INFO | [DONE 2B] scenario_d_tails s=2052 | 407.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.019628, 'high': 0.020611, 'higher': 0.021505}
+2026-12-04 16:12:07 | INFO | [SKIP 2B] scenario_d_tails seed=2051 already completed

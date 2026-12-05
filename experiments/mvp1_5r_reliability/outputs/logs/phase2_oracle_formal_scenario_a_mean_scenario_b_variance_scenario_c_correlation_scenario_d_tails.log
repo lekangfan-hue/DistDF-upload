@@ -1,0 +1,17 @@
+2026-12-04 14:12:56 | INFO | ========================================================================
+2026-12-04 14:12:56 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_a_mean', 'scenario_b_variance', 'scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 14:12:56 | INFO | ========================================================================
+2026-12-04 14:24:02 | INFO | ========================================================================
+2026-12-04 14:24:02 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_a_mean', 'scenario_b_variance', 'scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 14:24:02 | INFO | ========================================================================
+2026-12-04 14:29:02 | INFO | [DONE 2A] scenario_a_mean | 299.0s | ref=(2048,8192) | pooled SW2 rel err @(256,1024)=3.28%
+2026-12-04 14:29:32 | INFO | [DONE 2A] scenario_b_variance | 30.1s | ref=(2048,8192) | pooled SW2 rel err @(256,1024)=0.43%
+2026-12-04 14:34:22 | INFO | [DONE 2A] scenario_c_correlation | 290.6s | ref=(2048,8192) | pooled SW2 rel err @(256,1024)=1.45%
+2026-12-04 14:37:42 | INFO | [DONE 2A] scenario_d_tails | 199.2s | ref=(2048,8192) | pooled SW2 rel err @(256,1024)=13.52%
+2026-12-04 14:39:32 | INFO | ========================================================================
+2026-12-04 14:39:32 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_a_mean', 'scenario_b_variance', 'scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 14:39:32 | INFO | ========================================================================
+2026-12-04 14:43:41 | INFO | [DONE 2B] scenario_a_mean s=2046 | 248.4s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.016158, 'high': -0.017199, 'higher': -0.016974}
+2026-12-04 14:47:49 | INFO | [DONE 2B] scenario_a_mean s=2047 | 248.2s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.005908, 'high': -0.006255, 'higher': -0.006112}
+2026-12-04 14:52:22 | INFO | [DONE 2B] scenario_a_mean s=2048 | 273.1s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.015167, 'high': -0.015448, 'higher': -0.015268}
+2026-12-04 14:56:52 | INFO | [DONE 2B] scenario_a_mean s=2049 | 269.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.010504, 'high': -0.010626, 'higher': -0.010523}

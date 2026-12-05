@@ -1,0 +1,28 @@
+2026-12-04 14:46:06 | INFO | ========================================================================
+2026-12-04 14:46:06 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_b_variance', 'scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 14:46:06 | INFO | ========================================================================
+2026-12-04 14:50:55 | INFO | [DONE 2B] scenario_b_variance s=2046 | 289.1s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.006418, 'high': -0.006495, 'higher': -0.006472}
+2026-12-04 14:55:34 | INFO | [DONE 2B] scenario_b_variance s=2047 | 278.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.003088, 'high': 0.003697, 'higher': 0.003525}
+2026-12-04 15:01:07 | INFO | ========================================================================
+2026-12-04 15:01:07 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_b_variance', 'scenario_d_tails'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 15:01:07 | INFO | ========================================================================
+2026-12-04 15:01:08 | INFO | [SKIP 2B] scenario_b_variance seed=2046 already completed
+2026-12-04 15:01:08 | INFO | [SKIP 2B] scenario_b_variance seed=2047 already completed
+2026-12-04 15:03:50 | INFO | [DONE 2B] scenario_b_variance s=2048 | 162.5s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.005348, 'high': -0.005536, 'higher': -0.005516}
+2026-12-04 15:06:23 | INFO | [DONE 2B] scenario_b_variance s=2049 | 153.2s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.00655, 'high': 0.006704, 'higher': 0.006789}
+2026-12-04 15:09:00 | INFO | [DONE 2B] scenario_b_variance s=2050 | 156.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.005674, 'high': -0.00558, 'higher': -0.005551}
+2026-12-04 15:11:29 | INFO | [DONE 2B] scenario_b_variance s=2051 | 148.8s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.001526, 'high': -0.001296, 'higher': -0.00142}
+2026-12-04 15:14:04 | INFO | [DONE 2B] scenario_b_variance s=2052 | 154.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.010297, 'high': 0.01064, 'higher': 0.011062}
+2026-12-04 15:16:40 | INFO | [DONE 2B] scenario_b_variance s=2053 | 155.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.008199, 'high': -0.007753, 'higher': -0.007761}
+2026-12-04 15:19:17 | INFO | [DONE 2B] scenario_b_variance s=2054 | 157.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.00084, 'high': 0.001075, 'higher': 0.001012}
+2026-12-04 15:21:55 | INFO | [DONE 2B] scenario_b_variance s=2055 | 157.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.001012, 'high': -0.00078, 'higher': -0.000839}
+2026-12-04 15:28:59 | INFO | [DONE 2B] scenario_d_tails s=2046 | 424.4s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.000742, 'high': 0.000777, 'higher': 0.000846}
+2026-12-04 15:36:04 | INFO | [DONE 2B] scenario_d_tails s=2047 | 424.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.002098, 'high': -0.001817, 'higher': -0.001767}
+2026-12-04 15:43:05 | INFO | [DONE 2B] scenario_d_tails s=2048 | 421.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.040785, 'high': -0.043827, 'higher': -0.042736}
+2026-12-04 15:50:50 | INFO | [DONE 2B] scenario_d_tails s=2049 | 464.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.007037, 'high': 0.007826, 'higher': 0.00765}
+2026-12-04 15:58:44 | INFO | [DONE 2B] scenario_d_tails s=2050 | 473.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.005585, 'high': 0.005461, 'higher': 0.005471}
+2026-12-04 16:05:36 | INFO | [DONE 2B] scenario_d_tails s=2051 | 412.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.000857, 'high': 0.000867, 'higher': 0.000986}
+2026-12-04 16:12:23 | INFO | [DONE 2B] scenario_d_tails s=2052 | 407.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.019628, 'high': 0.020611, 'higher': 0.021505}
+2026-12-04 16:12:23 | INFO | [SKIP 2B] scenario_d_tails seed=2053 already completed
+2026-12-04 16:12:23 | INFO | [SKIP 2B] scenario_d_tails seed=2054 already completed
+2026-12-04 16:12:23 | INFO | [SKIP 2B] scenario_d_tails seed=2055 already completed

@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-04T07:23:29.193463+00:00",
+  "phase": "formal",
+  "scenario": "scenario_a_mean",
+  "seed": 2054,
+  "elapsed_sec": 245.03,
+  "m5_minus_m3_pooled": {
+    "original": -0.013227,
+    "high": -0.013762,
+    "higher": -0.013606
+  }
+}

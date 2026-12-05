@@ -1,0 +1,9 @@
+2026-12-04 17:55:06 | INFO | ========================================================================
+2026-12-04 17:55:06 | INFO | DCLF-MVP-1.5R Phase 5: Statistics, 12 Figures, and 5 Reports
+2026-12-04 17:55:06 | INFO | ========================================================================
+2026-12-04 17:55:06 | INFO | Loading 40 formal per-query files for Crossed-Cluster Bootstrap...
+2026-12-04 18:05:39 | INFO | Computed 720 paired statistical tests (Crossed vs Legacy Bootstrap + Holm).
+2026-12-04 18:05:39 | INFO | Objective Verdict: NO-GO | H1=False | H2=True
+2026-12-04 18:05:39 | INFO | Generating 12 figures (PNG + PDF) into /home/xyl001/zjy_work/DistDF/experiments/mvp1_5r_reliability/outputs/figures...
+2026-12-04 18:05:45 | INFO | Writing 5 Markdown reports into /home/xyl001/zjy_work/DistDF/experiments/mvp1_5r_reliability/reports...
+2026-12-04 18:05:46 | INFO | Phase 5 COMPLETE in 639.5s | Decision = NO-GO

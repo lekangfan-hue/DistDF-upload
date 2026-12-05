@@ -1,0 +1,50 @@
+2026-12-04 14:11:55 | INFO | ========================================================================
+2026-12-04 14:11:55 | INFO | DCLF-MVP-1.5R Phase 1: Checkpoint Repair | count=13 | dry_run=True
+2026-12-04 14:11:55 | INFO | ========================================================================
+2026-12-04 14:11:55 | INFO |   [01/13] scenario_c_correlation   | seed=2053 | M3_es_only         | old_epoch=1 | init=1.013197 -> old_best=1.013461
+2026-12-04 14:11:55 | INFO |   [02/13] scenario_d_tails         | seed=2046 | M3_es_only         | old_epoch=1 | init=1.120777 -> old_best=1.121071
+2026-12-04 14:11:55 | INFO |   [03/13] scenario_d_tails         | seed=2047 | A1_es_vs_alpha025  | old_epoch=1 | init=1.517824 -> old_best=1.519316
+2026-12-04 14:11:55 | INFO |   [04/13] scenario_d_tails         | seed=2047 | A2_es_vs_alpha075  | old_epoch=1 | init=1.226150 -> old_best=1.226826
+2026-12-04 14:11:55 | INFO |   [05/13] scenario_d_tails         | seed=2047 | A3_es_vs_crossvar  | old_epoch=1 | init=1.367803 -> old_best=1.368997
+2026-12-04 14:11:55 | INFO |   [06/13] scenario_d_tails         | seed=2047 | M4_vs_only         | old_epoch=1 | init=1.663662 -> old_best=1.665540
+2026-12-04 14:11:55 | INFO |   [07/13] scenario_d_tails         | seed=2047 | M5_es_vs           | old_epoch=1 | init=1.371987 -> old_best=1.373134
+2026-12-04 14:11:55 | INFO |   [08/13] scenario_d_tails         | seed=2049 | A1_es_vs_alpha025  | old_epoch=1 | init=1.529510 -> old_best=1.530193
+2026-12-04 14:11:55 | INFO |   [09/13] scenario_d_tails         | seed=2049 | A3_es_vs_crossvar  | old_epoch=1 | init=1.368861 -> old_best=1.368985
+2026-12-04 14:11:55 | INFO |   [10/13] scenario_d_tails         | seed=2049 | M5_es_vs           | old_epoch=1 | init=1.376130 -> old_best=1.376397
+2026-12-04 14:11:55 | INFO |   [11/13] scenario_d_tails         | seed=2051 | A2_es_vs_alpha075  | old_epoch=1 | init=1.271416 -> old_best=1.271557
+2026-12-04 14:11:55 | INFO |   [12/13] scenario_d_tails         | seed=2052 | A2_es_vs_alpha075  | old_epoch=1 | init=1.108813 -> old_best=1.109210
+2026-12-04 14:11:55 | INFO |   [13/13] scenario_d_tails         | seed=2052 | M3_es_only         | old_epoch=1 | init=1.027835 -> old_best=1.027989
+2026-12-04 14:11:55 | INFO | [DRY-RUN] Verified exact 13 affected models. No weights modified or trained.
+2026-12-04 14:11:56 | INFO | ========================================================================
+2026-12-04 14:11:56 | INFO | DCLF-MVP-1.5R Phase 1: Checkpoint Repair | count=13 | dry_run=False
+2026-12-04 14:11:56 | INFO | ========================================================================
+2026-12-04 14:11:56 | INFO |   [01/13] scenario_c_correlation   | seed=2053 | M3_es_only         | old_epoch=1 | init=1.013197 -> old_best=1.013461
+2026-12-04 14:11:56 | INFO |   [02/13] scenario_d_tails         | seed=2046 | M3_es_only         | old_epoch=1 | init=1.120777 -> old_best=1.121071
+2026-12-04 14:11:56 | INFO |   [03/13] scenario_d_tails         | seed=2047 | A1_es_vs_alpha025  | old_epoch=1 | init=1.517824 -> old_best=1.519316
+2026-12-04 14:11:56 | INFO |   [04/13] scenario_d_tails         | seed=2047 | A2_es_vs_alpha075  | old_epoch=1 | init=1.226150 -> old_best=1.226826
+2026-12-04 14:11:56 | INFO |   [05/13] scenario_d_tails         | seed=2047 | A3_es_vs_crossvar  | old_epoch=1 | init=1.367803 -> old_best=1.368997
+2026-12-04 14:11:56 | INFO |   [06/13] scenario_d_tails         | seed=2047 | M4_vs_only         | old_epoch=1 | init=1.663662 -> old_best=1.665540
+2026-12-04 14:11:56 | INFO |   [07/13] scenario_d_tails         | seed=2047 | M5_es_vs           | old_epoch=1 | init=1.371987 -> old_best=1.373134
+2026-12-04 14:11:56 | INFO |   [08/13] scenario_d_tails         | seed=2049 | A1_es_vs_alpha025  | old_epoch=1 | init=1.529510 -> old_best=1.530193
+2026-12-04 14:11:56 | INFO |   [09/13] scenario_d_tails         | seed=2049 | A3_es_vs_crossvar  | old_epoch=1 | init=1.368861 -> old_best=1.368985
+2026-12-04 14:11:56 | INFO |   [10/13] scenario_d_tails         | seed=2049 | M5_es_vs           | old_epoch=1 | init=1.376130 -> old_best=1.376397
+2026-12-04 14:11:56 | INFO |   [11/13] scenario_d_tails         | seed=2051 | A2_es_vs_alpha075  | old_epoch=1 | init=1.271416 -> old_best=1.271557
+2026-12-04 14:11:56 | INFO |   [12/13] scenario_d_tails         | seed=2052 | A2_es_vs_alpha075  | old_epoch=1 | init=1.108813 -> old_best=1.109210
+2026-12-04 14:11:56 | INFO |   [13/13] scenario_d_tails         | seed=2052 | M3_es_only         | old_epoch=1 | init=1.027835 -> old_best=1.027989
+2026-12-04 14:11:56 | INFO | Running checkpoint repair on Device=cuda:0 (NVIDIA GeForce RTX 4090)
+2026-12-04 14:11:58 | INFO |   [DONE 01/13] scenario_c_correlation s=2053 M3_es_only        | outcome=no_improvement src=initial       ep=0 | init=1.013197 (diff=0.0e+00) | orig=1.013461 -> new=1.013197
+2026-12-04 14:11:59 | INFO |   [DONE 02/13] scenario_d_tails       s=2046 M3_es_only        | outcome=no_improvement src=initial       ep=0 | init=1.120777 (diff=0.0e+00) | orig=1.121071 -> new=1.120777
+2026-12-04 14:12:00 | INFO |   [DONE 03/13] scenario_d_tails       s=2047 A1_es_vs_alpha025 | outcome=no_improvement src=initial       ep=0 | init=1.517824 (diff=0.0e+00) | orig=1.519316 -> new=1.517824
+2026-12-04 14:12:01 | INFO |   [DONE 04/13] scenario_d_tails       s=2047 A2_es_vs_alpha075 | outcome=no_improvement src=initial       ep=0 | init=1.226150 (diff=0.0e+00) | orig=1.226826 -> new=1.226150
+2026-12-04 14:12:02 | INFO |   [DONE 05/13] scenario_d_tails       s=2047 A3_es_vs_crossvar | outcome=no_improvement src=initial       ep=0 | init=1.367803 (diff=2.2e-16) | orig=1.368997 -> new=1.367803
+2026-12-04 14:12:03 | INFO |   [DONE 06/13] scenario_d_tails       s=2047 M4_vs_only        | outcome=no_improvement src=initial       ep=0 | init=1.663662 (diff=0.0e+00) | orig=1.665540 -> new=1.663662
+2026-12-04 14:12:04 | INFO |   [DONE 07/13] scenario_d_tails       s=2047 M5_es_vs          | outcome=no_improvement src=initial       ep=0 | init=1.371987 (diff=2.2e-16) | orig=1.373134 -> new=1.371987
+2026-12-04 14:12:05 | INFO |   [DONE 08/13] scenario_d_tails       s=2049 A1_es_vs_alpha025 | outcome=no_improvement src=initial       ep=0 | init=1.529510 (diff=2.2e-16) | orig=1.530193 -> new=1.529510
+2026-12-04 14:12:06 | INFO |   [DONE 09/13] scenario_d_tails       s=2049 A3_es_vs_crossvar | outcome=no_improvement src=initial       ep=0 | init=1.368861 (diff=0.0e+00) | orig=1.368985 -> new=1.368861
+2026-12-04 14:12:07 | INFO |   [DONE 10/13] scenario_d_tails       s=2049 M5_es_vs          | outcome=no_improvement src=initial       ep=0 | init=1.376130 (diff=0.0e+00) | orig=1.376397 -> new=1.376130
+2026-12-04 14:12:08 | INFO |   [DONE 11/13] scenario_d_tails       s=2051 A2_es_vs_alpha075 | outcome=no_improvement src=initial       ep=0 | init=1.271416 (diff=0.0e+00) | orig=1.271557 -> new=1.271416
+2026-12-04 14:12:09 | INFO |   [DONE 12/13] scenario_d_tails       s=2052 A2_es_vs_alpha075 | outcome=no_improvement src=initial       ep=0 | init=1.108813 (diff=0.0e+00) | orig=1.109210 -> new=1.108813
+2026-12-04 14:12:09 | INFO |   [DONE 13/13] scenario_d_tails       s=2052 M3_es_only        | outcome=no_improvement src=initial       ep=0 | init=1.027835 (diff=0.0e+00) | orig=1.027989 -> new=1.027835
+2026-12-04 14:12:09 | INFO | ========================================================================
+2026-12-04 14:12:09 | INFO | Phase 1 COMPLETE | repaired=13 | improved=0 | no_improvement=13 | numerical_failure=0 | all_best<=init=True | max_init_diff=2.22e-16
+2026-12-04 14:12:09 | INFO | ========================================================================

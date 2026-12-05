@@ -1,0 +1,6 @@
+2026-12-04 16:12:44 | INFO | ========================================================================
+2026-12-04 16:12:44 | INFO | DCLF-MVP-1.5R Phase 3 (SMOKE) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2046]
+2026-12-04 16:12:44 | INFO | ========================================================================
+2026-12-04 16:12:50 | INFO | [DONE] scenario_c_correlation s=2046 | 4.9s | Nat tau: M3=25.600(N=80.0,upper_boundary) M5=3.200(N=79.0,none)
+2026-12-04 16:12:51 | INFO | [DONE] scenario_d_tails       s=2046 | 1.5s | Nat tau: M3=6.400(N=79.9,none) M5=0.800(N=70.8,none)
+2026-12-04 16:12:51 | INFO | Phase 3 (SMOKE) COMPLETE | saved 140 policy records

@@ -1,0 +1,16 @@
+2026-12-04 14:10:54 | INFO | ========================================================================
+2026-12-04 14:10:54 | INFO | DCLF-MVP-1.5R Phase 0: Baseline Audit
+2026-12-04 14:10:54 | INFO | ========================================================================
+2026-12-04 14:10:54 | INFO | [1/6] Affected checkpoints: 13 / 240 (exact match with Section 1.4=True, all epoch 1=True; borderline sub-1e-4=2)
+2026-12-04 14:11:29 | INFO | ========================================================================
+2026-12-04 14:11:29 | INFO | DCLF-MVP-1.5R Phase 0: Baseline Audit
+2026-12-04 14:11:29 | INFO | ========================================================================
+2026-12-04 14:11:29 | INFO | [1/6] Affected checkpoints: 13 / 240 (exact match with Section 1.4=True, all epoch 1=True; borderline sub-1e-4=2)
+2026-12-04 14:11:29 | INFO | [2/6] Original checkpoint inventory: checked=240/240, missing=0, nonfinite=0, params=[79776], passed=True
+2026-12-04 14:11:33 | INFO | [3/6] Dataset SHA256 fingerprints generated for 40 (scenario, seed) bundles | all_zero_overlap=True
+2026-12-04 14:11:33 | INFO | [4/6] Historical Oracle SW2 rel error (256,1024 vs 512,2048): {'scenario_a_mean': '5.16%', 'scenario_b_variance': '0.70%', 'scenario_c_correlation': '2.57%', 'scenario_d_tails': '6.06%'}
+2026-12-04 14:11:34 | INFO | [5/6] Bootstrap structure audit: CONFIRMED: All 3 Reference Banks share identical query_idx (0..599) per seed (crossed structure), while MVP-1.5 statistics.py sampled q_idx independently per (seed, bank) via size=(s_dim, b_dim, q_dim).
+2026-12-04 14:11:34 | INFO | [6/6] Static AST anti-leakage audit: passed=True (violations=[])
+2026-12-04 14:11:34 | INFO | ========================================================================
+2026-12-04 14:11:34 | INFO | Phase 0 Audit COMPLETE | overall_audit_passed=True | saved to /home/xyl001/zjy_work/DistDF/experiments/mvp1_5r_reliability/outputs/summaries/phase0_baseline_audit.json
+2026-12-04 14:11:34 | INFO | ========================================================================

@@ -1,0 +1,23 @@
+2026-12-04 15:01:01 | INFO | ========================================================================
+2026-12-04 15:01:01 | INFO | DCLF-MVP-1.5R Phase 2 (FORMAL) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_a_mean', 'scenario_c_correlation'] | Seeds=[2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055]
+2026-12-04 15:01:01 | INFO | ========================================================================
+2026-12-04 15:01:01 | INFO | [SKIP 2B] scenario_a_mean seed=2046 already completed
+2026-12-04 15:01:01 | INFO | [SKIP 2B] scenario_a_mean seed=2047 already completed
+2026-12-04 15:01:01 | INFO | [SKIP 2B] scenario_a_mean seed=2048 already completed
+2026-12-04 15:01:01 | INFO | [SKIP 2B] scenario_a_mean seed=2049 already completed
+2026-12-04 15:05:41 | INFO | [DONE 2B] scenario_a_mean s=2050 | 279.2s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.008082, 'high': -0.008289, 'higher': -0.008198}
+2026-12-04 15:10:08 | INFO | [DONE 2B] scenario_a_mean s=2051 | 266.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.017924, 'high': -0.017479, 'higher': -0.017245}
+2026-12-04 15:14:42 | INFO | [DONE 2B] scenario_a_mean s=2052 | 274.4s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.008772, 'high': -0.008268, 'higher': -0.008179}
+2026-12-04 15:19:24 | INFO | [DONE 2B] scenario_a_mean s=2053 | 281.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.013032, 'high': 0.01278, 'higher': 0.012695}
+2026-12-04 15:23:29 | INFO | [DONE 2B] scenario_a_mean s=2054 | 245.0s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.013227, 'high': -0.013762, 'higher': -0.013606}
+2026-12-04 15:26:51 | INFO | [DONE 2B] scenario_a_mean s=2055 | 202.1s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.013224, 'high': -0.011979, 'higher': -0.011867}
+2026-12-04 15:30:20 | INFO | [DONE 2B] scenario_c_correlation s=2046 | 208.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.000634, 'high': -0.00058, 'higher': -0.000347}
+2026-12-04 15:33:10 | INFO | [DONE 2B] scenario_c_correlation s=2047 | 170.5s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.001002, 'high': -0.001075, 'higher': -0.00079}
+2026-12-04 15:36:38 | INFO | [DONE 2B] scenario_c_correlation s=2048 | 207.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -4.2e-05, 'high': 0.000235, 'higher': 0.000338}
+2026-12-04 15:39:32 | INFO | [DONE 2B] scenario_c_correlation s=2049 | 174.0s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.000171, 'high': -0.00011, 'higher': -9.4e-05}
+2026-12-04 15:42:53 | INFO | [DONE 2B] scenario_c_correlation s=2050 | 200.9s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.001088, 'high': -0.000765, 'higher': -0.000723}
+2026-12-04 15:45:52 | INFO | [DONE 2B] scenario_c_correlation s=2051 | 179.1s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 5e-05, 'high': 2.7e-05, 'higher': -2.3e-05}
+2026-12-04 15:48:49 | INFO | [DONE 2B] scenario_c_correlation s=2052 | 176.7s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': 0.000349, 'high': 0.000463, 'higher': 0.000554}
+2026-12-04 15:52:46 | INFO | [DONE 2B] scenario_c_correlation s=2053 | 237.3s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.001029, 'high': -0.000944, 'higher': -0.000897}
+2026-12-04 15:55:43 | INFO | [DONE 2B] scenario_c_correlation s=2054 | 176.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.00078, 'high': -0.00083, 'higher': -0.000928}
+2026-12-04 15:59:54 | INFO | [DONE 2B] scenario_c_correlation s=2055 | 251.6s | pooled dSW2(M5-M3)@matched_neff_100 = {'original': -0.000946, 'high': -0.000886, 'higher': -0.000843}

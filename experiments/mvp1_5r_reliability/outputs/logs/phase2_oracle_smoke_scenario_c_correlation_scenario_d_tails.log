@@ -1,0 +1,7 @@
+2026-12-04 14:12:23 | INFO | ========================================================================
+2026-12-04 14:12:23 | INFO | DCLF-MVP-1.5R Phase 2 (SMOKE) | Device=cuda:0 (NVIDIA GeForce RTX 4090) | Scenarios=['scenario_c_correlation', 'scenario_d_tails'] | Seeds=[2046]
+2026-12-04 14:12:23 | INFO | ========================================================================
+2026-12-04 14:12:25 | INFO | [DONE 2A] scenario_c_correlation | 1.9s | ref=(128,512) | pooled SW2 rel err @(64,256)=12.56%
+2026-12-04 14:12:29 | INFO | [DONE 2A] scenario_d_tails | 3.5s | ref=(128,512) | pooled SW2 rel err @(64,256)=6.96%
+2026-12-04 14:12:33 | INFO | [DONE 2B] scenario_c_correlation s=2046 | 4.3s | pooled dSW2(M5-M3)@matched_neff_15 = {'original': 0.001424, 'high': 0.000826}
+2026-12-04 14:12:43 | INFO | [DONE 2B] scenario_d_tails s=2046 | 9.6s | pooled dSW2(M5-M3)@matched_neff_15 = {'original': -0.004397, 'high': -0.003973}
