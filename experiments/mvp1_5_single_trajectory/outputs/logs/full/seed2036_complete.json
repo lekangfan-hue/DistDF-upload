@@ -1,0 +1,24 @@
+{
+  "seed": 2036,
+  "profile": "full",
+  "passed": true,
+  "source_sha256": "97ccf748e0151a82338ef103d3cd783ef9408121c3f99b83eea35a138cdf8652",
+  "data_sha256": "1f2023326e5eda636aca19ea43acd9c3a0078ea81733458f53fe9f6ce8b0531d",
+  "output_sha256": {
+    "metrics": "1b16fa352997ad94e4f79845dafff171a23a0665de49107640761fd8d29bebb7",
+    "predictions": "450eaa770d33f7945f1ddc9b1713379cf653377cdf66d850776899f810ee5b50"
+  },
+  "rows": 38300,
+  "evaluation_max_ess_error": 0.0002593994140625,
+  "training_max_ess_error": 0.0001220703125,
+  "gate_max_gradient_norm": 0.012662581168115139,
+  "oracle_cdf_residuals": {
+    "reference": 1.5630616645445627e-07,
+    "mixed_test": 1.7178093525416216e-06,
+    "single_test": 1.3328999637352013e-07,
+    "extrapolation_test": 6.686787070719902e-07
+  },
+  "selected_global_validation": "fixed_0.75",
+  "device": "cuda",
+  "torch": "2.14.1+cu126"
+}
