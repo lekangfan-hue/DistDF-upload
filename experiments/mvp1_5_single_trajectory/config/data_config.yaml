@@ -1,0 +1,12 @@
+historical_data_config: experiments/mvp1_1/config/mvp1_1.yaml
+history_length: 32
+channels: 4
+forecast_length: 32
+mixed_history_signature: 1.75
+mixed_coupling_span: 0.10
+extrapolation:
+  mean_multiplier: 1.45
+  scale_power: 1.25
+  rho_multiplier: 1.25
+  tail_degrees: [3, 3, 4, 6, null]
+  coupling_multiplier: 1.40

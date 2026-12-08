@@ -1,0 +1,12 @@
+seeds: [2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+pilot_seeds: [2036, 2037, 2038]
+folds: 5
+regimes:
+  train: [A, B, C, D, AB, AC, BC]
+  validation: [AD, BD, CD]
+  mixed_test: [ABC, BCD, ABCD]
+  single_test: [A, B, C, D]
+  extrapolation_test: [ABC, BCD, ABCD]
+sizes:
+  pilot: {train: 300, validation: 90, mixed_test: 90, single_test: 80, extrapolation_test: 60}
+  full: {train: 2000, validation: 500, mixed_test: 500, single_test: 400, extrapolation_test: 300}

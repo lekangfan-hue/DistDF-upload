@@ -1,0 +1,124 @@
+{
+  "seed": 2037,
+  "profile": "pilot",
+  "shapes": {
+    "train_ids": [
+      300
+    ],
+    "train_history": [
+      300,
+      32,
+      4
+    ],
+    "train_future": [
+      300,
+      32,
+      4
+    ],
+    "train_regime": [
+      300
+    ],
+    "validation_ids": [
+      90
+    ],
+    "validation_history": [
+      90,
+      32,
+      4
+    ],
+    "validation_future": [
+      90,
+      32,
+      4
+    ],
+    "validation_regime": [
+      90
+    ],
+    "mixed_test_ids": [
+      90
+    ],
+    "mixed_test_history": [
+      90,
+      32,
+      4
+    ],
+    "mixed_test_future": [
+      90,
+      32,
+      4
+    ],
+    "mixed_test_regime": [
+      90
+    ],
+    "single_test_ids": [
+      80
+    ],
+    "single_test_history": [
+      80,
+      32,
+      4
+    ],
+    "single_test_future": [
+      80,
+      32,
+      4
+    ],
+    "single_test_regime": [
+      80
+    ],
+    "extrapolation_test_ids": [
+      60
+    ],
+    "extrapolation_test_history": [
+      60,
+      32,
+      4
+    ],
+    "extrapolation_test_future": [
+      60,
+      32,
+      4
+    ],
+    "extrapolation_test_regime": [
+      60
+    ]
+  },
+  "counts": {
+    "train": {
+      "A": 43,
+      "B": 43,
+      "C": 43,
+      "D": 43,
+      "AB": 43,
+      "AC": 43,
+      "BC": 42
+    },
+    "validation": {
+      "AD": 30,
+      "BD": 30,
+      "CD": 30
+    },
+    "mixed_test": {
+      "ABC": 30,
+      "BCD": 30,
+      "ABCD": 30
+    },
+    "single_test": {
+      "A": 20,
+      "B": 20,
+      "C": 20,
+      "D": 20
+    },
+    "extrapolation_test": {
+      "ABC": 20,
+      "BCD": 20,
+      "ABCD": 20
+    }
+  },
+  "future_draws_per_context": 1,
+  "sha256": "d2fe2385d9149c8334f72d59e1af3f136898d355791c74226b65e261b2a01ee7",
+  "history_amplitude": 1.6523487166734414,
+  "history_pilot_entropy": 0.5000000000219311,
+  "latent_states_persisted": false,
+  "oracle_labels_persisted": false
+}

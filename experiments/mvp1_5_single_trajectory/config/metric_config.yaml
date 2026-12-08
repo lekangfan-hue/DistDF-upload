@@ -1,0 +1,13 @@
+hidden: 128
+embedding: 32
+gate_hidden: 32
+learning_rate: 0.002
+gate_learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip: 5.0
+train_ess: 50
+batch_size: 256
+epochs: {pilot: 4, full: 70}
+patience: 12
+min_delta: 0.00001
+stft: {nperseg: 16, noverlap: 8}

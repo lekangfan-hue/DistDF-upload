@@ -1,0 +1,23 @@
+{
+  "profile": "full",
+  "case": "B",
+  "H1_supported": true,
+  "H2_predictive_complement": true,
+  "H2_uniform_sw2_gain": false,
+  "H3_supported": false,
+  "seeds": [
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045
+  ],
+  "rows": 383000,
+  "max_oracle_cdf_residual": 4.832108217001085e-06,
+  "max_eval_ess_error": 0.0002593994140625
+}
