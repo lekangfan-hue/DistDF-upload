@@ -1,0 +1,37 @@
+baseline: a5c91b6819c53ad2784abc581dd19b9699cca5a5
+p0: f8c15ecb75ba6bd3a5de24b17886e0f7da634c93
+gap_cutoffs: [0.025, 0.10]
+reliability_bins: 10
+interval_coverage: 0.90
+kernel_ess: 16
+projection_seed: 20261209
+bank_count: 3
+seed_bootstrap: 25231
+pilot:
+  seeds: [2036, 2037, 2038]
+  history_budget: [1, 4, 16]
+  future_budget: [8, 16, 32]
+  donor_bank_size: 64
+  queries: 4
+  candidates: 5
+  projections: 24
+  quantiles: 128
+  history_repeats: 4
+  heldout_clouds: 12
+  bootstrap_draws: 16
+  ensemble_draws: 4
+  inference_draws: 499
+full:
+  seeds: [2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045]
+  history_budget: [1, 4, 16]
+  future_budget: [8, 16, 32]
+  donor_bank_size: 256
+  queries: 8
+  candidates: 8
+  projections: 48
+  quantiles: 256
+  history_repeats: 8
+  heldout_clouds: 20
+  bootstrap_draws: 32
+  ensemble_draws: 4
+  inference_draws: 2000
