@@ -74,7 +74,7 @@ def test_gaussian_runner_fixed_and_suffix_protocols():
 def test_distance_and_gap_variance_identities():
     cfg = config()
     bind_fdg(ROOT.parent / "FDG-Net", cfg)
-    from experiments.v2_4_lmr_bridge.analysis import cell_metrics, holm
+    from experiments.v2_4_lmr_bridge.analysis import auc, cell_metrics, holm
     rng = np.random.default_rng(44)
     distances = rng.uniform(.1, .9, (24, 5, 8))
     truth = rng.uniform(.1, .9, 8)
@@ -87,3 +87,4 @@ def test_distance_and_gap_variance_identities():
     assert margin.var(1, ddof=1).mean() == pytest.approx(independent.mean() - 2*metrics["within_gap_covariance"])
     assert metrics["distance_mse"] == pytest.approx(histories["distance_mse"].mean())
     np.testing.assert_allclose(holm([.01, .06, .02]), [.03, .06, .04])
+    assert auc(np.array([0.0, 0.5, 1.0]), np.array([0.0, 0.5, 1.0])) == 1.0

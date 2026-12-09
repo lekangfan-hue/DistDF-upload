@@ -131,6 +131,13 @@ B 相对固定完整窗目标的变化。漂移来自 Oracle 参考自身，距�
 """
     if stage == "formal":
         significant = effects[(effects.holm_permutation_p < .05) & ((effects.ci_high < 0) | (effects.ci_low > 0))]
+        r_mse = effects[(effects.contrast == "R") & (effects.metric == "distance_mse")].mean_effect
+        r_rank = effects[(effects.contrast == "R") & (effects.metric == "near_tie_error")].mean_effect
+        m_up = significant[(significant.contrast == "M") & (significant.metric == "distance_mse") &
+                           (significant.mean_effect > 0)]
+        m_down = significant[(significant.contrast == "M") & (significant.metric == "near_tie_error") &
+                             (significant.mean_effect < 0)]
+        interactions = significant[significant.contrast.str.contains("x")]
         evidence = []
         for (metric, contrast, protocol), found in significant.groupby(["metric","contrast","protocol"]):
             directions = ", ".join(f"{r.mechanism} {'下降' if r.mean_effect<0 else '上升'}" for r in found.itertuples())
@@ -141,13 +148,19 @@ B 相对固定完整窗目标的变化。漂移来自 Oracle 参考自身，距�
         content += f"""
 ## 正式证据与边界
 
+1. **R 的端点效应。** 在 L=16、M=64 时，R 从 8 增至 128，六个机制与协议组合的距离 MSE 变化为 {r_mse.min():.6f} 至 {r_mse.max():.6f}，Near-tie 错误率变化为 {r_rank.min():.4f} 至 {r_rank.max():.4f}。
+2. **L 与 M 的独立贡献。** 固定目标 A 中，L 的距离 MSE 效应很小且为正，只有 RS-VAR 的 Near-tie 改善达到校正门槛。随 L 变化目标的 B 中，只有 Gaussian 的 L 对距离 MSE 和 Near-tie 的改善同时达到门槛。增加 M 时，{len(m_up)}/6 个组合的 MSE 上升，{len(m_down)}/6 个组合的 Near-tie 错误下降达到门槛。固定目标的分解显示，M 增加时校正历史间方差下降，距离正偏差上升。
+3. **交互与适用边界。** {len(interactions)}/60 项交互对照达到双侧门槛。Gaussian 和 RS-VAR 的 M×R 对距离 MSE 在两协议及两个历史端点呈负向，GARCH 的 M×R 证据主要见短历史的排序误差。三阶结果限定于采样的角点。
+
 下表列出 Holm 置换 p 小于 0.05 且分层区间排除零的对照及方向。L、M、R 的结论限定于各主比较固定的其余预算，各机制用自己的条件律和距离尺度。
 
 {table(['指标','比较','协议','达到标准的机制及方向'],evidence)}
 
 在共同高预算的六个机制与协议组中，Near-tie 平均错误率高于 Large-gap 的判断为 **{'全部成立' if loo_order else '存在例外'}**。这项分层结果描述相对间隔秩。跨机制的绝对大小需参照各自的间隔均值。
 
-全距方差精确分成历史内未来云方差和历史云均值之间变异。调整的历史方差扣除了有限云均值的采样噪声。间隔方差包含两项距离的方差及其共享锚点协方差。有限云概率用独立同预算云评价。CGRE 的可观测输入及局限见 [研究交接](../UCG/UCG_EVIDENCE_HANDOFF.md)。
+距离估计的总方差精确分成历史内未来云方差和历史云均值之间变异。调整的历史方差扣除了有限云均值的采样噪声。间隔方差包含两项距离的方差及其共享锚点协方差。有限云概率用独立同预算云评价。CGRE 的可观测输入及局限见 [研究交接](../UCG/UCG_EVIDENCE_HANDOFF.md)。
+
+对固定历史证据及两个独立的大小为 R 的预测云，令 $A=E\\lVert Z-Z'\\rVert$、$B=E\\lVert W-W'\\rVert$ 为轨迹映射后的同分布内部范数。经验平方 Energy 的期望等于条件总体平方 Energy 加 $(A+B)/R$，因为 V-statistic 的内部求和含零对角项。报告的距离还需开方，其偏差与方差由独立未来云估计。
 """
     save(labels[stage], content)
     for protocol in ("A", "B"):
@@ -247,7 +260,9 @@ L=64、M=64、R=128 的全部比较和 Oracle 方向稳定子集如下。排序�
 
 {table(list(groups.columns),groups.itertuples(index=False,name=None))}
 
-近间隔更容易受参考数值差异影响。稳定子集只用于诊断。GARCH 边界粒子比较、EM 残差、各机制与各预算的完整结果均留档。独立种子承担统计推断，共用锚点、云或子预算产生的重复保持在种子内部。
+近间隔的参考数值敏感性由稳定子集诊断。GARCH 边界粒子比较、EM 残差、各机制与各预算的完整结果均留档。独立种子承担统计推断，共用锚点、云或子预算产生的重复保持在种子内部。
+
+代码复核修正了辅助 AUC 的平票处理。计算二元误序 AUC 时先排除平票再排序。P2 的 8,709,120 个第五云比较中发现 6 个平票事件或平票预测，P2 的早期归档保留当时的辅助 AUC 数值。正式分析清单记录了复核后的统计脚本哈希。主要终点使用预先确定的 Distance MSE 和 Near-tie Ranking Error。
 
 [完整逐种子表](../../outputs/V2.4/{stage}/analysis/by_seed.csv)
 """)
@@ -256,11 +271,16 @@ L=64、M=64、R=128 的全部比较和 Oracle 方向稳定子集如下。排序�
 
 
 def write_handoff(groups):
+    observed = groups[groups.protocol == "A"]
+    gap_auc = observed.heldout_error_auc_gap
+    cov_auc = observed.heldout_error_auc_covariance
     save("UCG_EVIDENCE_HANDOFF.md", f"""# CGRE 有限样本证据交接
 
 输入候选包括观测距离差、同锚距离对的重采样方差及协方差、独立证据预算 M、单历史长度 L 和未来轨迹来源预算 R。共同预算上的 AUC 对照见下表。AUC 用原始间隔、对角方差标准化和保留协方差标准化三种排序分数识别独立第五云误序。
 
 {table(['机制','协议','间隔 AUC','对角方差 AUC','协方差 AUC'],groups[['mechanism','protocol','heldout_error_auc_gap','heldout_error_auc_diagonal','heldout_error_auc_covariance']].itertuples(index=False,name=None))}
+
+共同高预算下，原始间隔 AUC 为 {gap_auc.min():.4f}–{gap_auc.max():.4f}，协方差标准化 AUC 为 {cov_auc.min():.4f}–{cov_auc.max():.4f}。这支持保留观测间隔作为风险基线。当前四云协方差修正的三个机制的 AUC 点估计都较低，其实际增量仍待独立验证。
 
 记录共享锚点的 $\mathrm{{Var}}(D_2-D_1)=\mathrm{{Var}}(D_2)+\mathrm{{Var}}(D_1)-2\mathrm{{Cov}}(D_1,D_2)$。样本很少时，四云方差和协方差本身带有估计噪声。有限云 AUC 评价区分度，概率校准应在分离的来源上通过 Brier、Log Loss 和可靠性图验证。
 

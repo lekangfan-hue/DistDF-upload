@@ -22,9 +22,11 @@ def half(gap):
 
 def auc(scores, events):
     labels = events.ravel()
+    binary = (labels == 0) | (labels == 1)
+    scores = rankdata(scores.ravel()[binary])
+    labels = labels[binary]
     if not np.any(labels == 0) or not np.any(labels == 1):
         return np.nan
-    scores = rankdata(scores.ravel())
     n1 = np.sum(labels == 1)
     n0 = np.sum(labels == 0)
     return float((scores[labels == 1].sum() - n1*(n1+1)/2)/(n1*n0))
@@ -243,7 +245,7 @@ def analyze(stage, cfg, destination):
                                                   metric=name, **effect(delta[:, None], cfg["statistics"])))
         pd.DataFrame(decomposition).to_csv(destination / "paired_error_components.csv", index=False)
     status = {"stage": stage, "seeds": seeds, "panels": len(panels), "passing": sum(row["all_references_passed"] for row in panels),
-              "effect_rows": len(effects), "budgets": len(cells)}
+              "effect_rows": len(effects), "budgets": len(cells), "statistics_sha256": sha(__file__)}
     write_json(destination / "analysis_manifest.json", status)
     print(status, flush=True)
     return dataframes
