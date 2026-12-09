@@ -57,3 +57,15 @@ def test_full_window_matches_frozen_garch_and_rs_var_suffix():
     cov = (rs.spec.phis[2] ** 112)*np.eye(4) + (1 - rs.spec.phis[2] ** 112)*(chol@chol.T)
     np.testing.assert_allclose(np.cov(samples[:, -8, :], rowvar=False), cov, atol=.045)
     assert np.isfinite(adapter.log_likelihood(samples[:10, -8:], 2)).all()
+
+
+def test_gaussian_runner_fixed_and_suffix_protocols():
+    cfg = config()
+    bind_fdg(ROOT.parent / "FDG-Net", cfg)
+    from experiments.v2_4_lmr_bridge.engine import panel
+    cfg = cfg | {"M": [16], "R": [8], "independent_history_repeats": 2, "normalization_draws": 8}
+    result, record = panel("gaussian", 2060, [(8, 16, 8)], cfg, "cpu")
+    assert record["all_references_passed"]
+    assert result["d_A_8_16_8"].shape == (2, 5, 28)
+    np.testing.assert_array_equal(result["reference_A"], result["reference_B64"])
+    assert len(result["triplet_left"]) == 168

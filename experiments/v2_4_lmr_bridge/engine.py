@@ -15,6 +15,7 @@ from experiments.v2_3_finite_sample_geometry.estimation import _many_distances, 
 from experiments.v2_3_finite_sample_geometry.oracle import build, reference, role_seed
 from fdgnet.mc_pos.distances import TRAJECTORY
 from fdgnet.ucogl.distances import transform_trajectories
+from fdgnet.v2_2_1.oracle.posterior_sampling import sample_posterior_mixture_futures
 
 
 @dataclass
@@ -36,7 +37,7 @@ class Target:
         pi = self.true_weights[i] if weights is None else weights
         if self.filter:
             return self.filter.future(h, c, self.offset, pi, size, seed, self.terminals[i])
-        return self.oracle.sample_future_conditional(h, c, size, seed, posterior=pi)
+        return sample_posterior_mixture_futures(self.oracle, h, c, size, seed, posterior=pi)
 
 
 def _target(key, oracle, histories, conditions, filter_, size, scales, pairs):
