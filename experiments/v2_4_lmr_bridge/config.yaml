@@ -1,0 +1,32 @@
+distdf_base: 976299838574b1d2eaed4ea99d3502c03b92f1d4
+fdg_design: 1edc81f63e893e3632a04d5786a372b69ca3fdc9
+mechanisms: [gaussian, garch, rs_var]
+protocols: [A, B]
+dimension: 4
+future_horizon: 8
+contexts: 8
+maximum_history: 64
+independent_history_repeats: 24
+L: [8, 16, 32, 64]
+M: [16, 32, 64, 128]
+R: [8, 16, 32, 64, 128]
+pilot_seeds: [2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069]
+formal_seeds: [2070, 2071, 2072, 2073, 2074, 2075, 2076, 2077, 2078, 2079, 2080, 2081, 2082, 2083, 2084, 2085, 2086, 2087, 2088, 2089]
+vote_clouds: 4
+probability_bins: 10
+normalization_draws: 256
+EM: {pseudocount: 0.5, max_iterations: 100, tolerance: 0.0001}
+reference:
+  quadrature_orders: [64, 128]
+  analytic_relative_tolerance: 0.00001
+  draws_per_stream: [4096, 8192, 16384]
+  min_spearman: 0.95
+  max_relative_l1: 0.05
+  stable_gap_multiple: 2.0
+garch:
+  estimator_particles: 512
+  oracle_particles: 4096
+  validation_particles: 16384
+  posterior_abs_mean_limit: 0.05
+  terminal_log_ratio_p95_limit: 0.15
+statistics: {bootstrap_replicates: 2000, randomization_replicates: 19999, seed: 240627}
