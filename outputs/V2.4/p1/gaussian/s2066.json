@@ -1,0 +1,184 @@
+{
+  "mechanism": "gaussian",
+  "seed": 2066,
+  "budgets": [
+    [
+      8,
+      64,
+      128
+    ],
+    [
+      16,
+      16,
+      128
+    ],
+    [
+      16,
+      32,
+      128
+    ],
+    [
+      16,
+      64,
+      8
+    ],
+    [
+      16,
+      64,
+      16
+    ],
+    [
+      16,
+      64,
+      32
+    ],
+    [
+      16,
+      64,
+      64
+    ],
+    [
+      16,
+      64,
+      128
+    ],
+    [
+      16,
+      128,
+      128
+    ],
+    [
+      32,
+      64,
+      128
+    ],
+    [
+      64,
+      64,
+      128
+    ]
+  ],
+  "references": {
+    "A": [
+      {
+        "method": "Gaussian Laplace quadrature",
+        "budget": 128,
+        "spearman": 0.9999999999999998,
+        "relative_l1": 1.23760159380049e-11,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 3.4139697517389575e-12,
+        "max_half_difference": 8.373024495966774e-12
+      }
+    ],
+    "B8": [
+      {
+        "method": "Gaussian Laplace quadrature",
+        "budget": 128,
+        "spearman": 0.9999999999999998,
+        "relative_l1": 1.066261861850369e-11,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 2.897016208274523e-12,
+        "max_half_difference": 7.346401265095892e-12
+      }
+    ],
+    "B16": [
+      {
+        "method": "Gaussian Laplace quadrature",
+        "budget": 128,
+        "spearman": 0.9999999999999998,
+        "relative_l1": 9.33337374150923e-12,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 2.744721860506846e-12,
+        "max_half_difference": 7.469136420468203e-12
+      }
+    ],
+    "B32": [
+      {
+        "method": "Gaussian Laplace quadrature",
+        "budget": 128,
+        "spearman": 0.9999999999999998,
+        "relative_l1": 1.2366802136605995e-11,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 3.4108261849828483e-12,
+        "max_half_difference": 8.372053050820227e-12
+      }
+    ],
+    "B64": [
+      {
+        "method": "Gaussian Laplace quadrature",
+        "budget": 128,
+        "spearman": 0.9999999999999998,
+        "relative_l1": 1.23760159380049e-11,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 3.4139697517389575e-12,
+        "max_half_difference": 8.373024495966774e-12
+      }
+    ]
+  },
+  "all_references_passed": true,
+  "controlled_target_sha256": "9a88e2af394c5c09aa215241d900d512c1211c3e5eb61989267ae6d596a6dfb8",
+  "oracle_seconds": 0.013799162115901709,
+  "seconds": 1.7685538718942553,
+  "peak_gpu_bytes": 243462656,
+  "new_em_iterations": {
+    "A/8/64": 18,
+    "B/8/64": 21,
+    "A/16/16": 10,
+    "A/16/32": 11,
+    "A/16/64": 11,
+    "A/16/128": 12,
+    "B/16/16": 10,
+    "B/16/32": 11,
+    "B/16/64": 11,
+    "B/16/128": 11,
+    "A/32/64": 8,
+    "B/32/64": 8,
+    "A/64/64": 5,
+    "B/64/64": 5
+  },
+  "signature": "0c5280e91d38fa106c3c6e570a686a80b8c4f29997abcefdc1b21ae17ad72353",
+  "stage": "p1",
+  "archive_sha256": "d3f8c843e8f14a27bd5e216520e0c19ccb2a64dd5dab6fd22e2943a496e3463d",
+  "bytes": 353256,
+  "source_sha256": {
+    "config.yaml": "954f4b1b793f31f61545b2058f56925b2de7f77771ceb836abf0361a5bae1d98",
+    "protocol.py": "3c3a4ddbaf85101945997abd6c916d3785145faee3988cba7d8733bd7e6f7a5f",
+    "boundary.py": "f3a94445643380d4b835ab438f27e37d311666f6416509e6ff35fd3c2800b7c6",
+    "engine.py": "17381eee52ad8dfc29847b0a6b5e79ba42357d2b389f3c6f6be71f0885dfe122",
+    "run.py": "d0b0787e89bac129059fcec634ca34607a6c2ecf5589384507b8fddfee9a008f",
+    "validation.py": "a1da4a0377a8df20af0e3113febc873299fbaa265c8184ec035d46ea4bed0d8f"
+  },
+  "dependency_sha256": {
+    "configs/V2.4/lmr_bridge_design.yaml": "f1f5c4b88209e1605d1140702c989de16b3215a2198ecf2535a1f85d84ede8f8",
+    "reports/V2.4/V2.4_LMR_BRIDGE_DESIGN.md": "071236eff1ba6ab3ddddfcae97b948b6a12adb2ea16a473a6560f6f2a9637cf0",
+    "reports/V2.4/V2.4_VARIABLE_SEMANTICS.md": "35496e2503ba362e37390e190781a16b7c26541f57b72c407ba5edeac150f02c",
+    "experiments/v2_4_lmr_bridge/adapter.py": "319dffa1a58342bfae8bf2b73936552023e79958fcebb1510914f38b67e2447b",
+    "experiments/v2_3_finite_sample_geometry/estimation.py": "f27fcf692737e5492ca83187de53c8374b8f32cff141820a557e0326042d5974",
+    "experiments/v2_3_finite_sample_geometry/metrics.py": "be6f70328f4a08a0887ca503e38cc51564b4a04e734b162c05312e3cfcae530c",
+    "experiments/v2_3_finite_sample_geometry/oracle.py": "b1fdfed3422b5e9fb10d9233ea54c3be8d4940d72a380d2426bdb8209e87deb9",
+    "fdgnet/v2/oracle/history_state_oracle.py": "ea704ff23a1157e9dfe1b884db50395326a78463097a65569d510cd2ca9f35de",
+    "fdgnet/v2_2/oracle/garch_posterior.py": "b436cc0079db057e3db7e1bd3c25bb1b3c2d0cd993ecb9238b98c2d0f49b293d",
+    "fdgnet/v2_2_1/oracle/posterior_sampling.py": "a8284f5695f6d936af960c769226f56507f8df252da902a28aa81506e3f3a861",
+    "fdgnet/ucogl/distances.py": "bf41bc8a72c5f108587db6c37cb37f636b0a8333ec2d17986c5c4ee909c0b501"
+  },
+  "commit": "e4037621a3f577f80485768f89b4bdc456fbf956",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu126",
+    "scipy": "1.17.1",
+    "PyYAML": "6.0.4",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  }
+}
