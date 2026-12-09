@@ -69,3 +69,21 @@ def test_gaussian_runner_fixed_and_suffix_protocols():
     assert result["d_A_8_16_8"].shape == (2, 5, 28)
     np.testing.assert_array_equal(result["reference_A"], result["reference_B64"])
     assert len(result["triplet_left"]) == 168
+
+
+def test_distance_and_gap_variance_identities():
+    cfg = config()
+    bind_fdg(ROOT.parent / "FDG-Net", cfg)
+    from experiments.v2_4_lmr_bridge.analysis import cell_metrics, holm
+    rng = np.random.default_rng(44)
+    distances = rng.uniform(.1, .9, (24, 5, 8))
+    truth = rng.uniform(.1, .9, 8)
+    left = np.arange(4)
+    right = left + 4
+    metrics, histories, _ = cell_metrics(distances, truth, left, right, left, np.ones(4, dtype=bool), 10)
+    assert metrics["distance_variance"] == pytest.approx(metrics["within_history_variance"] + metrics["between_history_variance"])
+    margin = distances[..., right] - distances[..., left]
+    independent = distances[..., left].var(1, ddof=1) + distances[..., right].var(1, ddof=1)
+    assert margin.var(1, ddof=1).mean() == pytest.approx(independent.mean() - 2*metrics["within_gap_covariance"])
+    assert metrics["distance_mse"] == pytest.approx(histories["distance_mse"].mean())
+    np.testing.assert_allclose(holm([.01, .06, .02]), [.03, .06, .04])

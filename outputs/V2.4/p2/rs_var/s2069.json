@@ -1,0 +1,319 @@
+{
+  "mechanism": "rs_var",
+  "seed": 2069,
+  "budgets": [
+    [
+      8,
+      16,
+      8
+    ],
+    [
+      8,
+      16,
+      128
+    ],
+    [
+      8,
+      32,
+      128
+    ],
+    [
+      8,
+      64,
+      8
+    ],
+    [
+      8,
+      64,
+      16
+    ],
+    [
+      8,
+      64,
+      32
+    ],
+    [
+      8,
+      64,
+      64
+    ],
+    [
+      8,
+      64,
+      128
+    ],
+    [
+      8,
+      128,
+      8
+    ],
+    [
+      8,
+      128,
+      128
+    ],
+    [
+      16,
+      16,
+      128
+    ],
+    [
+      16,
+      32,
+      128
+    ],
+    [
+      16,
+      64,
+      8
+    ],
+    [
+      16,
+      64,
+      16
+    ],
+    [
+      16,
+      64,
+      32
+    ],
+    [
+      16,
+      64,
+      64
+    ],
+    [
+      16,
+      64,
+      128
+    ],
+    [
+      16,
+      128,
+      128
+    ],
+    [
+      32,
+      16,
+      128
+    ],
+    [
+      32,
+      32,
+      128
+    ],
+    [
+      32,
+      64,
+      8
+    ],
+    [
+      32,
+      64,
+      16
+    ],
+    [
+      32,
+      64,
+      32
+    ],
+    [
+      32,
+      64,
+      64
+    ],
+    [
+      32,
+      64,
+      128
+    ],
+    [
+      32,
+      128,
+      128
+    ],
+    [
+      64,
+      16,
+      8
+    ],
+    [
+      64,
+      16,
+      128
+    ],
+    [
+      64,
+      32,
+      128
+    ],
+    [
+      64,
+      64,
+      8
+    ],
+    [
+      64,
+      64,
+      16
+    ],
+    [
+      64,
+      64,
+      32
+    ],
+    [
+      64,
+      64,
+      64
+    ],
+    [
+      64,
+      64,
+      128
+    ],
+    [
+      64,
+      128,
+      8
+    ],
+    [
+      64,
+      128,
+      128
+    ]
+  ],
+  "references": {
+    "A": [
+      {
+        "method": "Independent unbiased squared Energy Monte Carlo",
+        "budget": 4096,
+        "spearman": 0.9967159277504104,
+        "relative_l1": 0.015120877506768807,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 0.0022781717281839947,
+        "max_half_difference": 0.006208380667173746
+      }
+    ],
+    "B8": [
+      {
+        "method": "Independent unbiased squared Energy Monte Carlo",
+        "budget": 4096,
+        "spearman": 0.9978106185002736,
+        "relative_l1": 0.014350315187940475,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 0.0021232735300982684,
+        "max_half_difference": 0.006494527232978192
+      }
+    ],
+    "B16": [
+      {
+        "method": "Independent unbiased squared Energy Monte Carlo",
+        "budget": 4096,
+        "spearman": 0.9989053092501368,
+        "relative_l1": 0.010988994861321655,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 0.001649529110733913,
+        "max_half_difference": 0.005224523942346654
+      }
+    ],
+    "B32": [
+      {
+        "method": "Independent unbiased squared Energy Monte Carlo",
+        "budget": 4096,
+        "spearman": 0.9994526546250683,
+        "relative_l1": 0.010907139348754934,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 0.0016369110573307183,
+        "max_half_difference": 0.004148408389449354
+      }
+    ],
+    "B64": [
+      {
+        "method": "Independent unbiased squared Energy Monte Carlo",
+        "budget": 4096,
+        "spearman": 0.9967159277504104,
+        "relative_l1": 0.015120877506768807,
+        "passed": true,
+        "negative_stream_squares": 0,
+        "negative_reference_squares": 0,
+        "mean_half_difference": 0.0022781717281839947,
+        "max_half_difference": 0.006208380667173746
+      }
+    ]
+  },
+  "all_references_passed": true,
+  "controlled_target_sha256": "668d76a3f7c8c50250d5248a85d311a2146b8395a88bff9b2cedffb0c136d0d0",
+  "oracle_seconds": 0.00011678505688905716,
+  "seconds": 3.247943331953138,
+  "peak_gpu_bytes": 243462656,
+  "new_em_iterations": {
+    "A/8/16": 10,
+    "A/8/32": 11,
+    "A/8/64": 11,
+    "A/8/128": 11,
+    "B/8/16": 10,
+    "B/8/32": 11,
+    "B/8/64": 10,
+    "B/8/128": 11,
+    "A/32/16": 3,
+    "A/32/32": 3,
+    "A/32/64": 5,
+    "A/32/128": 4,
+    "B/32/16": 3,
+    "B/32/32": 3,
+    "B/32/64": 5,
+    "B/32/128": 4,
+    "A/64/16": 2,
+    "A/64/32": 2,
+    "A/64/64": 2,
+    "A/64/128": 2,
+    "B/64/16": 2,
+    "B/64/32": 2,
+    "B/64/64": 2,
+    "B/64/128": 2
+  },
+  "signature": "0c5280e91d38fa106c3c6e570a686a80b8c4f29997abcefdc1b21ae17ad72353",
+  "stage": "p2",
+  "archive_sha256": "15fe8408f8b119cbeabce7a813a9860fbc74c3f1663775ba95f74a9e4a7659db",
+  "bytes": 967617,
+  "source_sha256": {
+    "config.yaml": "954f4b1b793f31f61545b2058f56925b2de7f77771ceb836abf0361a5bae1d98",
+    "protocol.py": "3c3a4ddbaf85101945997abd6c916d3785145faee3988cba7d8733bd7e6f7a5f",
+    "boundary.py": "f3a94445643380d4b835ab438f27e37d311666f6416509e6ff35fd3c2800b7c6",
+    "engine.py": "17381eee52ad8dfc29847b0a6b5e79ba42357d2b389f3c6f6be71f0885dfe122",
+    "run.py": "d0b0787e89bac129059fcec634ca34607a6c2ecf5589384507b8fddfee9a008f",
+    "validation.py": "a1da4a0377a8df20af0e3113febc873299fbaa265c8184ec035d46ea4bed0d8f"
+  },
+  "dependency_sha256": {
+    "configs/V2.4/lmr_bridge_design.yaml": "f1f5c4b88209e1605d1140702c989de16b3215a2198ecf2535a1f85d84ede8f8",
+    "reports/V2.4/V2.4_LMR_BRIDGE_DESIGN.md": "071236eff1ba6ab3ddddfcae97b948b6a12adb2ea16a473a6560f6f2a9637cf0",
+    "reports/V2.4/V2.4_VARIABLE_SEMANTICS.md": "35496e2503ba362e37390e190781a16b7c26541f57b72c407ba5edeac150f02c",
+    "experiments/v2_4_lmr_bridge/adapter.py": "319dffa1a58342bfae8bf2b73936552023e79958fcebb1510914f38b67e2447b",
+    "experiments/v2_3_finite_sample_geometry/estimation.py": "f27fcf692737e5492ca83187de53c8374b8f32cff141820a557e0326042d5974",
+    "experiments/v2_3_finite_sample_geometry/metrics.py": "be6f70328f4a08a0887ca503e38cc51564b4a04e734b162c05312e3cfcae530c",
+    "experiments/v2_3_finite_sample_geometry/oracle.py": "b1fdfed3422b5e9fb10d9233ea54c3be8d4940d72a380d2426bdb8209e87deb9",
+    "fdgnet/v2/oracle/history_state_oracle.py": "ea704ff23a1157e9dfe1b884db50395326a78463097a65569d510cd2ca9f35de",
+    "fdgnet/v2_2/oracle/garch_posterior.py": "b436cc0079db057e3db7e1bd3c25bb1b3c2d0cd993ecb9238b98c2d0f49b293d",
+    "fdgnet/v2_2_1/oracle/posterior_sampling.py": "a8284f5695f6d936af960c769226f56507f8df252da902a28aa81506e3f3a861",
+    "fdgnet/ucogl/distances.py": "bf41bc8a72c5f108587db6c37cb37f636b0a8333ec2d17986c5c4ee909c0b501"
+  },
+  "commit": "6673c60aeedce625ee925fbd1242eca696ce4ab3",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu126",
+    "scipy": "1.17.1",
+    "PyYAML": "6.0.4",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  }
+}

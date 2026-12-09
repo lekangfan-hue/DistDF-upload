@@ -113,6 +113,22 @@ B 相对固定完整窗目标的变化。漂移来自 Oracle 参考自身，距�
 
 [逐种子结果]({summary_path}/by_seed.csv) · [全部配对比较]({summary_path}/contrasts.csv) · [预算曲线]({summary_path}/axes.pdf) · [概率分箱]({summary_path}/calibration_bins.csv)
 """
+    component_path = OUTPUT / stage / "analysis" / "paired_error_components.csv"
+    if component_path.exists():
+        components = pd.read_csv(component_path)
+        axes = components[components.contrast.isin(["L", "M", "R"])]
+        piv = axes.pivot(index=["mechanism","protocol","contrast"], columns="metric", values="mean_effect").reset_index()
+        keys = ["mechanism", "protocol", "contrast", "distance_bias", "distance_variance",
+                "adjusted_between_history_variance", "future_cloud_variance", "within_gap_variance", "within_gap_covariance"]
+        content += f"""
+## 误差来源与间隔传播
+
+下表是端点配对的平均差。方差与协方差单位为 Energy 距离的平方。间隔方差沿同一历史上的独立未来云估计。历史间方差已扣除有限云均值的噪声。分量的区间在完整种子层重抽，沿用相同的预算配对。
+
+{table(keys,piv[keys].itertuples(index=False,name=None))}
+
+[分量配对与区间]({summary_path}/paired_error_components.csv)
+"""
     if stage == "formal":
         significant = effects[(effects.holm_permutation_p < .05) & ((effects.ci_high < 0) | (effects.ci_low > 0))]
         evidence = []

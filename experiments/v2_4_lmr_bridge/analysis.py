@@ -223,6 +223,25 @@ def analyze(stage, cfg, destination):
     if len(estimates):
         summary = dataframes["by_seed"].groupby(["mechanism","protocol","L","M","R"]).mean(numeric_only=True).drop(columns="seed")
         summary.reset_index().to_csv(destination / "means.csv", index=False)
+        # Derived moments are estimated on complete seed panels. Resample the
+        # seed-level differences with the same pairing for every component.
+        decomposition = []
+        indexed = dataframes["by_seed"]
+        components = ["distance_bias", "distance_abs_bias", "distance_variance", "future_cloud_variance",
+                      "adjusted_between_history_variance", "within_gap_variance", "within_gap_covariance"]
+        for (mechanism, protocol), block in indexed.groupby(["mechanism", "protocol"]):
+            for label, budgets, coefficients in contrasts(stage):
+                cells_at_budget = []
+                for l, m, r in budgets:
+                    cell = block[(block.L == l) & (block.M == m) & (block.R == r)]
+                    cells_at_budget.append(cell.set_index("seed").reindex(seeds)[components])
+                derived = sum(weight * sample for weight, sample in zip(coefficients, cells_at_budget, strict=True))
+                for name in components:
+                    delta = derived[name].to_numpy()
+                    if np.isfinite(delta).all():
+                        decomposition.append(dict(mechanism=mechanism, protocol=protocol, contrast=label,
+                                                  metric=name, **effect(delta[:, None], cfg["statistics"])))
+        pd.DataFrame(decomposition).to_csv(destination / "paired_error_components.csv", index=False)
     status = {"stage": stage, "seeds": seeds, "panels": len(panels), "passing": sum(row["all_references_passed"] for row in panels),
               "effect_rows": len(effects), "budgets": len(cells)}
     write_json(destination / "analysis_manifest.json", status)
